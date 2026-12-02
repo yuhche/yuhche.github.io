@@ -443,79 +443,58 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "\nBuilding fast vision systems for the edge.\n",
+    "title": "Engineering vision systems for the edge.",
     "section": "",
-    "text": "ML Engineer · Computer Vision & Edge AI · Sweden\n\n\n\nI’m Yuhua Cheng, a machine learning engineer working on image signal processing, object detection, segmentation, and efficient on-device inference. This blog documents my experiments in computer vision, ML compilers, and data engineering.\n\n\nRead the blog → Explore projects About & CV"
-  },
-  {
-    "objectID": "index.html#selected-projects",
-    "href": "index.html#selected-projects",
-    "title": "\nBuilding fast vision systems for the edge.\n",
-    "section": "Selected Projects",
-    "text": "Selected Projects\nAll projects →"
-  },
-  {
-    "objectID": "index.html#recent-writing",
-    "href": "index.html#recent-writing",
-    "title": "\nBuilding fast vision systems for the edge.\n",
-    "section": "Recent Writing",
-    "text": "Recent Writing\nAll articles →"
+    "text": "Yuhua Cheng · Computer Vision & Edge AI · Sweden\n  \n  Engineering vision systems for the edge.\n  \n    I am a machine learning engineer working across image signal processing, object detection, segmentation, and efficient on-device inference. This is my technical notebook on computer vision, ML compilers, and data tooling.\n  \n  \n    Read the journal →\n    \n      Projects\n      Curriculum Vitae\n      GitHub ↗\n    \n  \n\n\n\n  \n    01\n    Selected Projects\n  \n  All projects →\n\n\n\n\n\n\n\n\nVision Transformers\n\n\n\nViT\n\nTransformers\n\nPyTorch\n\n\n\nFrom attention mechanisms to ViT, DETR, and SegFormer — implemented from scratch in PyTorch.\n\n\n\nFeb 15, 2026\n\n\n\n\n\n\n\n\n\n\nComputational Photography with Halide\n\n\n\nComputational Photography\n\nHalide\n\nC++\n\n\n\nImplementation of image processing pipelines and computational photography algorithms using the Halide domain-specific language.\n\n\n\nMay 15, 2024\n\n\n\n\n\n\n\n\n\n\nIntegrating ncnn with Apache TVM\n\n\n\nML Compilation\n\nEdge AI\n\nC++\n\n\n\nIntegrated Tencent’s ncnn inference engine into Apache TVM via BYOC, achieving 30% speedup over Arm Compute Library on Raspberry Pi 4B.\n\n\n\nOct 6, 2023\n\n\n\n\n\n\n\n\n\n\nIris Landmark Localization\n\n\n\nComputer Vision\n\nPyTorch\n\nLandmark Detection\n\nEdge AI\n\nncnn\n\n\n\nDense iris landmark regression trained on synthesized eye images — end-to-end from synthetic data generation to real-world inference.\n\n\n\nSep 1, 2023\n\n\n\n\n\n\nNo matching items\n\n\n  \n    02\n    Recent Writing\n  \n  Full archive →\n\n\n\n\n\n\nPolars Study Note 09: Working with S3\n\n\n\npolars\n\ndata-engineering\n\ns3\n\ncloud\n\npolars-study-notes\n\n\n\n\nHow to read, scan, and analyze Parquet data on S3 directly from Polars — with lazy evaluation, anonymous access, and streaming\n\n\n\n\n\n\nFeb 10, 2026\n\n8 min\n\n\n\n\n\n\nPolars Study Note 08: Joins\n\n\n\npolars\n\ndata-engineering\n\njoins\n\npolars-study-notes\n\n\n\n\nComprehensive guide to all join types in Polars with practical examples\n\n\n\n\n\n\nFeb 8, 2026\n\n13 min\n\n\n\n\n\n\nPolars Study Note 07: Date/Time — Parsing, Durations, and Time Zones\n\n\n\npolars\n\ndatetime\n\npolars-study-notes\n\n\n\n\nPractical guide to parsing dates/times, working with durations, and handling time zones in Polars\n\n\n\n\n\n\nFeb 3, 2026\n\n5 min\n\n\n\n\n\n\nPolars Study Note 06: Data Integrity - Handling Nulls and Schema Validation\n\n\n\npolars\n\ndata-engineering\n\npolars-study-notes\n\n\n\n\nLearn to maintain data integrity in Polars through null handling techniques and schema validation strategies\n\n\n\n\n\n\nFeb 2, 2026\n\n14 min\n\n\n\n\n\n\nPolars Study Note 05: Working with Structs - Nested Data Structures\n\n\n\npolars\n\ndata-engineering\n\npolars-study-notes\n\n\n\n\nUnderstanding how to work with struct columns in Polars for hierarchical and nested data\n\n\n\n\n\n\nJan 29, 2026\n\n12 min\n\n\n\n\n\n\nPolars Study Note 04: Working with Lists - explode, implode, and List Operations\n\n\n\npolars\n\ndata-engineering\n\npolars-study-notes\n\n\n\n\nUnderstanding how to work with nested list data in Polars using explode, implode, and list operations\n\n\n\n\n\n\nJan 28, 2026\n\n12 min\n\n\n\n\nNo matching items\n\n\n  \n    Talos — named after the bronze automaton forged by Hephaestus to patrol Crete autonomously. A fitting emblem for machines that see, decide, and act on small hardware at the edge.\n  \n  About & story →\n\n\n\n\n\n Back to top"
   },
   {
     "objectID": "blog.html",
     "href": "blog.html",
-    "title": "Blog",
+    "title": "Writing",
     "section": "",
     "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\nPolars Study Note 09: Working with S3\n\n\n\npolars\n\ndata-engineering\n\ns3\n\ncloud\n\npolars-study-notes\n\n\n\n\nHow to read, scan, and analyze Parquet data on S3 directly from Polars — with lazy evaluation, anonymous access, and streaming\n\n\n\n\n\n\nFeb 10, 2026\n\n8 min\n\n\n\n\n\n\nPolars Study Note 08: Joins\n\n\n\npolars\n\ndata-engineering\n\njoins\n\npolars-study-notes\n\n\n\n\nComprehensive guide to all join types in Polars with practical examples\n\n\n\n\n\n\nFeb 8, 2026\n\n13 min\n\n\n\n\n\n\nPolars Study Note 07: Date/Time — Parsing, Durations, and Time Zones\n\n\n\npolars\n\ndatetime\n\npolars-study-notes\n\n\n\n\nPractical guide to parsing dates/times, working with durations, and handling time zones in Polars\n\n\n\n\n\n\nFeb 3, 2026\n\n5 min\n\n\n\n\n\n\nPolars Study Note 06: Data Integrity - Handling Nulls and Schema Validation\n\n\n\npolars\n\ndata-engineering\n\npolars-study-notes\n\n\n\n\nLearn to maintain data integrity in Polars through null handling techniques and schema validation strategies\n\n\n\n\n\n\nFeb 2, 2026\n\n14 min\n\n\n\n\n\n\nPolars Study Note 05: Working with Structs - Nested Data Structures\n\n\n\npolars\n\ndata-engineering\n\npolars-study-notes\n\n\n\n\nUnderstanding how to work with struct columns in Polars for hierarchical and nested data\n\n\n\n\n\n\nJan 29, 2026\n\n12 min\n\n\n\n\n\n\nPolars Study Note 04: Working with Lists - explode, implode, and List Operations\n\n\n\npolars\n\ndata-engineering\n\npolars-study-notes\n\n\n\n\nUnderstanding how to work with nested list data in Polars using explode, implode, and list operations\n\n\n\n\n\n\nJan 28, 2026\n\n12 min\n\n\n\n\n\n\nPolars Study Note 03: map_elements vs map_batches vs Native Expressions\n\n\n\npolars\n\ndata-engineering\n\npolars-study-notes\n\n\n\n\nUnderstanding when to use map_elements, map_batches, and native Polars expressions\n\n\n\n\n\n\nJan 19, 2026\n\n3 min\n\n\n\n\n\n\nPolars Study Note 02: Window Functions\n\n\n\npolars\n\ndata-engineering\n\npolars-study-notes\n\n\n\n\nMaster window functions in Polars for advanced data transformations\n\n\n\n\n\n\nJan 18, 2026\n\n2 min\n\n\n\n\n\n\nPolars Study Note 01: Selectors\n\n\n\npolars\n\ndata-engineering\n\npolars-study-notes\n\n\n\n\nPolars selectors for efficient column selection\n\n\n\n\n\n\nJan 17, 2026\n\n4 min\n\n\n\n\n\n\nDifference between TFLite Python API vs TFLite Micro Python API\n\n\n\ntflite\n\ntflite-micro\n\ncode\n\ntinyml\n\n\n\n\nComparing the TFLite (LiteRT) and TFLite Micro Python APIs on YOLOv8n — API differences, inference speed, and why their quantized outputs diverge.\n\n\n\n\n\n\nAug 5, 2025\n\n6 min\n\n\n\n\n\n\nWelcome To My Blog\n\n\n\nnews\n\n\n\n\nAn introduction to Talos — documenting my learning journey across computer vision, edge ML, ML compilation, and modern data tooling.\n\n\n\n\n\n\nAug 2, 2025\n\n1 min\n\n\n\n\nNo matching items\n Back to top"
   },
   {
     "objectID": "about.html",
     "href": "about.html",
-    "title": "About Me",
+    "title": "About",
     "section": "",
-    "text": "I am Yuhua Cheng, a machine learning engineer based in Sweden. I work across the full vision stack — from image signal processing (ISP) and computational photography to object detection, tracking, segmentation, and face recognition systems running on resource-constrained edge hardware.\nThis site is my technical notebook: a place to share benchmarks, architecture implementations from scratch, ML compiler experiments, and day-to-day engineering notes."
-  },
-  {
-    "objectID": "about.html#why-talos",
-    "href": "about.html#why-talos",
-    "title": "About Me",
-    "section": "Why “Talos”?",
-    "text": "Why “Talos”?\nIn Greek mythology, Talos was a giant bronze automaton forged by Hephaestus to guard Crete. He circled the island three times a day, watching for ships and acting on what he saw, with no help from the gods. He’s often called the first robot.\nThat’s roughly what I build: machines that see, decide, and act on their own, on small hardware, right at the edge."
+    "text": "I am Yuhua Cheng, a machine learning engineer based in Sweden. I work across the full vision stack — from image signal processing (ISP) and computational photography to object detection, tracking, segmentation, and face recognition systems running on resource-constrained edge hardware.\nThis site is my technical notebook: a place to document benchmarks, architecture implementations from scratch, ML compiler experiments, and day-to-day engineering notes."
   },
   {
     "objectID": "about.html#focus-areas",
     "href": "about.html#focus-areas",
-    "title": "About Me",
+    "title": "About",
     "section": "Focus Areas",
-    "text": "Focus Areas\n\n\n\nEdge ML Optimization & Deployment\n\nBringing complex deep learning models to microcontrollers, mobile SoCs, and embedded devices through quantization, pruning, and runtime optimization.\n\n\n\nComputer Vision Systems\n\nDesigning end-to-end vision pipelines covering ISP, object detection, tracking, semantic segmentation, and facial/iris landmark localization.\n\n\n\nML Compilation & Inference Acceleration\n\nExploring graph-level optimizations, custom codegen backends (Apache TVM BYOC, ncnn), and schedule-driven DSLs (Halide) for low-latency inference.\n\n\n\nVision Transformers & Architectures\n\nImplementing foundational and modern Transformer architectures — from self-attention and ViT to DETR and SegFormer — cleanly from scratch in PyTorch."
+    "text": "Focus Areas\n\n  \n    01\n    Edge ML Optimization & Deployment\n    Bringing complex deep learning models to microcontrollers, mobile SoCs, and embedded devices through quantization, pruning, and runtime optimization.\n  \n  \n    02\n    Computer Vision Systems\n    Designing end-to-end vision pipelines covering ISP, object detection, tracking, semantic segmentation, and facial/iris landmark localization.\n  \n  \n    03\n    ML Compilation & Acceleration\n    Exploring graph-level optimizations, custom codegen backends (Apache TVM BYOC, ncnn), and schedule-driven DSLs (Halide) for low-latency inference.\n  \n  \n    04\n    Vision Transformers & Architectures\n    Implementing foundational and modern Transformer architectures — from self-attention and ViT to DETR and SegFormer — cleanly from scratch in PyTorch."
   },
   {
     "objectID": "cv.html",
     "href": "cv.html",
     "title": "Curriculum Vitae",
     "section": "",
-    "text": "Prefer a printable copy? Download the full PDF version of my resume.\n\nDownload CV (PDF) →"
+    "text": "Yuhua Cheng\n    Machine Learning Engineer · Based in Sweden\n  \n  Download PDF →"
   },
   {
     "objectID": "cv.html#experience",
     "href": "cv.html#experience",
     "title": "Curriculum Vitae",
     "section": "Experience",
-    "text": "Experience\n\n\n\nMachine Learning Engineer June 2024 – Present\n\n\nVerisure Innovation AB · Sweden\n\n\nBuilding computer vision and efficient deep learning solutions for resource-constrained edge devices."
+    "text": "Experience\n\n  \n    Jun 2024 – Present\n    \n      Machine Learning Engineer\n      Verisure Innovation AB · Sweden\n      \n        Building computer vision and efficient deep learning solutions for resource-constrained edge devices."
   },
   {
     "objectID": "cv.html#education",
     "href": "cv.html#education",
     "title": "Curriculum Vitae",
     "section": "Education",
-    "text": "Education\n\n\n\nM.Sc. in High Performance Computing Chalmers University of Technology\n\n\nGothenburg, Sweden\n\n\n\n\nB.Eng. in Electrical Engineering Beijing Normal University\n\n\nBeijing, China"
+    "text": "Education\n\n  \n    Master's Degree\n    \n      M.Sc. in High Performance Computing\n      Chalmers University of Technology · Gothenburg, Sweden\n    \n  \n  \n    Bachelor's Degree\n    \n      B.Eng. in Electrical Engineering\n      Beijing Normal University · Beijing, China"
   },
   {
     "objectID": "cv.html#technical-skills",
     "href": "cv.html#technical-skills",
     "title": "Curriculum Vitae",
     "section": "Technical Skills",
-    "text": "Technical Skills\n\n\nSpecialization\n\n\nDigital Image Processing Computer Vision Object Detection Object Segmentation Edge Computing Efficient ML\n\n\n\n\nFrameworks & Compilers\n\n\nPyTorch TensorFlow Keras TFLite / LiteRT TFLite Micro Apache TVM ncnn Halide OpenCV\n\n\n\n\nLanguages\n\n\nPython C++"
+    "text": "Technical Skills\n\n  \n    Specialization\n    \n      Digital Image Processing\n      Computer Vision\n      Object Detection\n      Object Segmentation\n      Edge Computing\n      Efficient ML\n    \n  \n  \n    Frameworks\n    \n      PyTorch\n      TensorFlow\n      Keras\n      TFLite / LiteRT\n      TFLite Micro\n      Apache TVM\n      ncnn\n      Halide\n      OpenCV\n    \n  \n  \n    Languages\n    \n      Python\n      C++"
   },
   {
     "objectID": "posts/2025-08-05-tfl-vs-tflm/index.html",

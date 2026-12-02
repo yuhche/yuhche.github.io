@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>About Me – Talos</title>
+<title>About – Talos</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -48,9 +48,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-7536f2eada32609f8f8aa236eb740d4e.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-b76f56f9498fb832e0d4938a8bfaceb0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-2f27688de1d1ea2ce980f2025d6ca6e6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-b76f56f9498fb832e0d4938a8bfaceb0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-6f60b77892fc3912b96dba6703ad4b02.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-2c5bf3a33c4a5e6a4f42e40c12bcd86e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-6f60b77892fc3912b96dba6703ad4b02.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -78,13 +78,16 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&amp;display=swap" rel="stylesheet">
 
 
 <link rel="stylesheet" href="styles.css">
-<meta property="og:title" content="About Me – Talos">
+<meta property="og:title" content="About – Talos">
 <meta property="og:description" content="Machine learning engineer focused on computer vision and efficient on-device inference, based in Sweden.">
 <meta property="og:site_name" content="Talos">
-<meta name="twitter:title" content="About Me – Talos">
+<meta name="twitter:title" content="About – Talos">
 <meta name="twitter:description" content="Machine learning engineer focused on computer vision and efficient on-device inference, based in Sweden.">
 <meta name="twitter:card" content="summary">
 </head>
@@ -285,7 +288,7 @@ ul.task-list li input[type="checkbox"] {
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./blog.html"> 
-<span class="menu-text">Blog</span></a>
+<span class="menu-text">Writing</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./projects.html"> 
@@ -336,7 +339,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">About Me</h1>
+<h1 class="title">About</h1>
 <p class="subtitle lead">Machine learning engineer focused on computer vision and efficient on-device inference, based in Sweden.</p>
 </div>
 
@@ -355,42 +358,45 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p>I am <strong>Yuhua Cheng</strong>, a machine learning engineer based in Sweden. I work across the full vision stack — from image signal processing (ISP) and computational photography to object detection, tracking, segmentation, and face recognition systems running on resource-constrained edge hardware.</p>
-<p>This site is my technical notebook: a place to share benchmarks, architecture implementations from scratch, ML compiler experiments, and day-to-day engineering notes.</p>
-<div class="nw-hero-actions" style="margin-top: 1.25rem; margin-bottom: 2rem;">
-<p><a href="https://github.com/yuhche" class="nw-btn nw-btn-primary">GitHub</a> <a href="https://www.linkedin.com/in/yuhua-cheng-nomad/" class="nw-btn nw-btn-ghost">LinkedIn</a> <a href="./cv.html" class="nw-btn nw-btn-ghost">View CV</a></p>
+<p>This site is my technical notebook: a place to document benchmarks, architecture implementations from scratch, ML compiler experiments, and day-to-day engineering notes.</p>
+<div class="t-hero-nav" style="margin: 1.5rem 0 2.25rem;">
+  <a href="https://github.com/yuhche" class="t-btn t-btn-ink">GitHub ↗</a>
+  <a href="https://www.linkedin.com/in/yuhua-cheng-nomad/" class="t-btn t-btn-subtle">LinkedIn ↗</a>
+  <a href="cv.html" class="t-btn t-btn-subtle">Curriculum Vitae →</a>
 </div>
-<section id="why-talos" class="level2">
-<h2 class="anchored" data-anchor-id="why-talos">Why “Talos”?</h2>
-<p>In Greek mythology, <strong>Talos</strong> was a giant bronze automaton forged by Hephaestus to guard Crete. He circled the island three times a day, watching for ships and acting on what he saw, with no help from the gods. He’s often called the first robot.</p>
-<p>That’s roughly what I build: machines that see, decide, and act on their own, on small hardware, right at the edge.</p>
-</section>
+
+<div class="t-myth-box">
+  <div class="t-myth-label">Why "Talos"?</div>
+  <p>
+    In Greek mythology, <strong>Talos</strong> was a giant bronze automaton forged by Hephaestus to guard Crete. He circled the island three times a day, watching for approaching ships and acting on what he saw — entirely on his own.
+  </p>
+  <p>
+    Often called the first robot, he captures what I aim to build: machines that see, decide, and act reliably on small hardware, right at the edge.
+  </p>
+</div>
 <section id="focus-areas" class="level2">
 <h2 class="anchored" data-anchor-id="focus-areas">Focus Areas</h2>
-<div class="nw-card-grid">
-<div class="nw-card">
-<div class="nw-card-title">
-<p>Edge ML Optimization &amp; Deployment</p>
-</div>
-<p>Bringing complex deep learning models to microcontrollers, mobile SoCs, and embedded devices through quantization, pruning, and runtime optimization.</p>
-</div>
-<div class="nw-card">
-<div class="nw-card-title">
-<p>Computer Vision Systems</p>
-</div>
-<p>Designing end-to-end vision pipelines covering ISP, object detection, tracking, semantic segmentation, and facial/iris landmark localization.</p>
-</div>
-<div class="nw-card">
-<div class="nw-card-title">
-<p>ML Compilation &amp; Inference Acceleration</p>
-</div>
-<p>Exploring graph-level optimizations, custom codegen backends (Apache TVM BYOC, ncnn), and schedule-driven DSLs (Halide) for low-latency inference.</p>
-</div>
-<div class="nw-card">
-<div class="nw-card-title">
-<p>Vision Transformers &amp; Architectures</p>
-</div>
-<p>Implementing foundational and modern Transformer architectures — from self-attention and ViT to DETR and SegFormer — cleanly from scratch in PyTorch.</p>
-</div>
+<div class="t-focus-grid">
+  <div class="t-focus-card">
+    <div class="t-focus-num">01</div>
+    <div class="t-focus-title">Edge ML Optimization &amp; Deployment</div>
+    <p>Bringing complex deep learning models to microcontrollers, mobile SoCs, and embedded devices through quantization, pruning, and runtime optimization.</p>
+  </div>
+  <div class="t-focus-card">
+    <div class="t-focus-num">02</div>
+    <div class="t-focus-title">Computer Vision Systems</div>
+    <p>Designing end-to-end vision pipelines covering ISP, object detection, tracking, semantic segmentation, and facial/iris landmark localization.</p>
+  </div>
+  <div class="t-focus-card">
+    <div class="t-focus-num">03</div>
+    <div class="t-focus-title">ML Compilation &amp; Acceleration</div>
+    <p>Exploring graph-level optimizations, custom codegen backends (Apache TVM BYOC, ncnn), and schedule-driven DSLs (Halide) for low-latency inference.</p>
+  </div>
+  <div class="t-focus-card">
+    <div class="t-focus-num">04</div>
+    <div class="t-focus-title">Vision Transformers &amp; Architectures</div>
+    <p>Implementing foundational and modern Transformer architectures — from self-attention and ViT to DETR and SegFormer — cleanly from scratch in PyTorch.</p>
+  </div>
 </div>
 
 
