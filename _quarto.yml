@@ -8,15 +8,24 @@ project:
     - "series/"
 
 website:
-  title: "Nomad's Wonderland"
-  site-url: https://digital-nomad-cheng.github.io
-  favicon: favicon.png
+  title: "Talos"
+  description: "Engineering notes on computer vision, edge AI, ML compilation, and modern data tooling."
+  site-url: https://yuhche.github.io
+  favicon: favicon.svg
   open-graph: true
   twitter-card: true
+  back-to-top-navigation: true
+  search:
+    location: navbar
+    type: overlay
   navbar:
+    logo: favicon.svg
+    pinned: true
     left:
       - href: index.qmd
-        text: Latest
+        text: Home
+      - href: blog.qmd
+        text: Blog
       - href: projects.qmd
         text: Projects
       # Uncomment once tutorials or notes are added:
@@ -27,17 +36,41 @@ website:
       - href: cv.qmd
         text: CV
       - href: about.qmd
-        text: About Me
+        text: About
     right:
       - icon: github
-        href: https://github.com/digital-nomad-cheng
+        href: https://github.com/yuhche
+        aria-label: GitHub
       - icon: linkedin
         href: https://www.linkedin.com/in/yuhua-cheng-nomad/
+        aria-label: LinkedIn
+      - icon: rss
+        href: blog.xml
+        aria-label: RSS Feed
+  page-footer:
+    left: "© 2026 Yuhua Cheng · Talos"
+    right:
+      - icon: github
+        href: https://github.com/yuhche
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/yuhua-cheng-nomad/
+        aria-label: LinkedIn
+      - icon: rss
+        href: blog.xml
+        aria-label: RSS Feed
 
 format:
   html:
     theme:
-      light: cosmo
-      dark: darkly
+      light: [cosmo, theme-light.scss]
+      dark: [darkly, theme-dark.scss]
     css: styles.css
+    highlight-style: github
+    code-copy: true
+    code-overflow: wrap
+    smooth-scroll: true
     toc: true
+    toc-depth: 3
+    toc-title: "On this page"
+    include-after-body: _includes/progress.html

@@ -1,11 +1,15 @@
 ---
 title: "Projects"
+subtitle: "Selected engineering builds in computer vision, ML compilation, computational photography, and edge inference."
 listing:
   contents: projects
-  type: default
+  type: grid
+  grid-columns: 2
   sort: "date desc"
+  fields: [title, description, categories, date]
   categories: true
+  sort-ui: false
+  filter-ui: true
 page-layout: full
+title-block-banner: false
 ---
-
-A collection of projects I've built to learn and experiment with deep learning, computer vision, and efficient ML.

@@ -1,0 +1,21 @@
+---
+title: "Blog"
+subtitle: "Deep dives, benchmarks, and engineering notes on edge ML, computer vision, and Polars."
+listing:
+  contents:
+    - posts
+    - series/tutorials
+    - "!series/tutorials/index.qmd"
+    - series/notes
+    - "!series/notes/index.qmd"
+  sort: "date desc"
+  type: default
+  fields: [date, title, description, categories, reading-time]
+  categories: true
+  sort-ui: true
+  filter-ui: true
+  feed: true
+  page-size: 12
+page-layout: full
+title-block-banner: false
+---

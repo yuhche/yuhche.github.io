@@ -1,113 +1,965 @@
-/* ── Fonts ─────────────────────────────────────────── */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+/* ==========================================================================
+   Talos — Nordic Technical Journal Design System
+   Uses CSS variables injected by theme-light.scss & theme-dark.scss
+   ========================================================================== */
+
+/* ── Base & Typography ──────────────────────────────────────────────────── */
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
 
 body {
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  letter-spacing: -0.01em;
+  background-color: var(--nw-bg);
+  color: var(--nw-ink-body);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
 }
 
-/* ── Navbar ────────────────────────────────────────── */
-.navbar {
-  border-bottom: 2px solid rgba(37, 99, 235, 0.15);
-}
-
-.navbar .navbar-brand {
+h1, h2, h3, h4 {
+  font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: var(--nw-ink);
+  letter-spacing: -0.025em;
   font-weight: 700;
-  letter-spacing: -0.02em;
-}
-
-.navbar .nav-link:hover {
-  color: #2563eb !important;
-  transition: color 0.2s ease;
-}
-
-/* ── Code blocks ───────────────────────────────────── */
-div.sourceCode {
-  border-radius: 8px;
-  border: 1px solid rgba(0, 0, 0, 0.08);
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
-}
-
-pre > code {
-  font-size: 0.88em;
-  line-height: 1.6;
-}
-
-/* ── Listing cards ─────────────────────────────────── */
-.quarto-listing .card,
-.quarto-listing .list-group-item {
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-  border-radius: 8px;
-}
-
-.quarto-listing .card:hover,
-.quarto-listing .list-group-item:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
-}
-
-/* ── Category badges ───────────────────────────────── */
-.quarto-category {
-  border-radius: 999px;
-  padding: 2px 10px;
-  font-size: 0.78em;
-  font-weight: 500;
-}
-
-/* ── Headings ──────────────────────────────────────── */
-h1, h2, h3 {
-  font-weight: 700;
-  letter-spacing: -0.02em;
 }
 
 h1 {
-  font-size: 2rem;
+  font-size: clamp(1.9rem, 3.2vw, 2.5rem);
+  line-height: 1.18;
+  font-weight: 800;
 }
 
-/* ── Links ─────────────────────────────────────────── */
+h2 {
+  font-size: 1.45rem;
+  margin-top: 2.4rem;
+  margin-bottom: 0.9rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid var(--nw-border);
+}
+
+h3 {
+  font-size: 1.15rem;
+  margin-top: 1.75rem;
+}
+
+main p,
+main li,
+main td {
+  color: var(--nw-ink-body);
+  font-weight: 400;
+  letter-spacing: normal;
+  word-spacing: normal;
+}
+
+main strong {
+  color: var(--nw-ink);
+  font-weight: 600;
+}
+
+/* ── Reading Progress Bar (subtle 2px accent bar at very top) ───────────── */
+#nw-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 0%;
+  height: 2.5px;
+  background: linear-gradient(90deg, var(--nw-accent), #38bdf8);
+  z-index: 2000;
+  transition: width 60ms linear;
+  pointer-events: none;
+}
+
+/* ── Frosted Glass Navbar ───────────────────────────────────────────────── */
+#quarto-header {
+  border-bottom: 1px solid var(--nw-border);
+}
+
+.navbar {
+  background-color: var(--nw-nav-bg) !important;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  padding-top: 0.65rem;
+  padding-bottom: 0.65rem;
+  border-bottom: none;
+}
+
+.navbar .navbar-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  font-weight: 800;
+  font-size: 1.05rem;
+  letter-spacing: -0.03em;
+  color: var(--nw-ink) !important;
+}
+
+.navbar .navbar-logo {
+  max-height: 28px;
+  width: auto;
+  border-radius: 6px;
+}
+
+.navbar .nav-link {
+  color: var(--nw-ink-muted) !important;
+  font-size: 0.92rem;
+  font-weight: 500;
+  padding: 0.35rem 0.75rem !important;
+  border-radius: 7px;
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+.navbar .nav-link:hover {
+  color: var(--nw-ink) !important;
+  background-color: var(--nw-surface-subtle);
+}
+
+.navbar .nav-link.active,
+.navbar .nav-link[aria-current="page"] {
+  color: var(--nw-accent) !important;
+  background-color: var(--nw-accent-soft);
+  font-weight: 600;
+}
+
+.navbar .quarto-navbar-tools .quarto-navigation-tool,
+.navbar #quarto-search .aa-DetachedSearchButton {
+  color: var(--nw-ink-muted) !important;
+}
+
+.navbar .quarto-navbar-tools .quarto-navigation-tool:hover {
+  color: var(--nw-accent) !important;
+}
+
+/* ── Links ──────────────────────────────────────────────────────────────── */
 main a {
-  color: #2563eb;
+  color: var(--nw-accent);
   text-decoration: none;
+  text-underline-offset: 3px;
   transition: color 0.15s ease;
 }
 
 main a:hover {
-  color: #1d4ed8;
+  color: var(--nw-accent-hover);
+  text-decoration: underline;
 }
 
-/* ── About page ────────────────────────────────────── */
-.about-entity .about-links a {
+/* Never underline card or button links */
+main .nw-btn:hover,
+main .nw-card a:hover,
+main .quarto-grid-item a:hover,
+main .quarto-post a:hover,
+main .about-links a:hover {
+  text-decoration: none;
+}
+
+/* ── Editorial Hero (Home Page) ─────────────────────────────────────────── */
+.nw-hero {
+  position: relative;
+  padding: 3.2rem 0 2.6rem;
+  margin-bottom: 2.5rem;
+  border-bottom: 1px solid var(--nw-border);
+  background: var(--nw-hero-glow);
+}
+
+.nw-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.76rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--nw-accent);
+  background: var(--nw-accent-soft);
+  border: 1px solid var(--nw-accent-border);
+  padding: 0.34rem 0.85rem;
   border-radius: 999px;
-  transition: transform 0.15s ease;
+  margin-bottom: 1.25rem;
 }
 
-.about-entity .about-links a:hover {
-  transform: scale(1.05);
+.nw-eyebrow p {
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: inherit;
+  line-height: 1.3;
 }
 
-/* ── Dark mode adjustments ─────────────────────────── */
-body.quarto-dark main a {
-  color: #60a5fa;
+.nw-eyebrow-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background-color: var(--nw-accent);
+  display: inline-block;
+  flex-shrink: 0;
 }
 
-body.quarto-dark main a:hover {
-  color: #93c5fd;
+h1.nw-hero-title {
+  font-size: clamp(2.1rem, 4.4vw, 3.15rem);
+  line-height: 1.12;
+  letter-spacing: -0.035em;
+  font-weight: 800;
+  color: var(--nw-ink);
+  max-width: 18ch;
+  margin: 0 0 1.1rem;
+  border: none;
+  padding: 0;
 }
 
-body.quarto-dark .navbar .nav-link:hover {
-  color: #60a5fa !important;
+.nw-hero-lead {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 1.08rem;
+  font-weight: 400;
+  line-height: 1.7;
+  letter-spacing: normal;
+  word-spacing: normal;
+  color: var(--nw-ink-body);
+  max-width: 60ch;
+  margin: 0 0 1.75rem;
 }
 
-body.quarto-dark div.sourceCode {
-  border-color: rgba(255, 255, 255, 0.1);
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+.nw-hero-actions,
+.nw-hero-actions > p {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0;
 }
 
-body.quarto-dark .navbar {
-  border-bottom-color: rgba(96, 165, 250, 0.2);
+.nw-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 0.92rem;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.005em;
+  word-spacing: normal;
+  white-space: nowrap;
+  padding: 0.65rem 1.25rem;
+  border-radius: 9px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
 }
 
-body.quarto-dark .quarto-listing .card:hover,
-body.quarto-dark .quarto-listing .list-group-item:hover {
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+.nw-btn-primary {
+  background-color: var(--nw-accent);
+  color: #ffffff !important;
+  border: 1px solid transparent;
+  box-shadow: var(--nw-shadow-sm);
+}
+
+.nw-btn-primary:hover {
+  background-color: var(--nw-accent-hover);
+  color: #ffffff !important;
+  transform: translateY(-1px);
+  box-shadow: var(--nw-shadow-md);
+}
+
+body.quarto-dark .nw-btn-primary {
+  color: #0b0f17 !important;
+}
+
+body.quarto-dark .nw-btn-primary:hover {
+  color: #0b0f17 !important;
+}
+
+.nw-btn-ghost {
+  background-color: var(--nw-surface);
+  color: var(--nw-ink) !important;
+  border: 1px solid var(--nw-border-strong);
+}
+
+.nw-btn-ghost:hover {
+  background-color: var(--nw-surface-hover);
+  border-color: var(--nw-accent);
+  color: var(--nw-accent) !important;
+  transform: translateY(-1px);
+}
+
+/* ── Section Headers (Home & Custom Pages) ──────────────────────────────── */
+.nw-section-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 2.75rem;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--nw-border);
+}
+
+.nw-section-header h2 {
+  margin: 0;
+  padding: 0;
+  border: none;
+  font-size: 1.3rem;
+  letter-spacing: -0.02em;
+}
+
+.nw-section-header > p {
+  margin: 0;
+}
+
+.nw-section-link {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--nw-accent);
+  white-space: nowrap;
+}
+
+/* ── Post & Page Title Blocks ───────────────────────────────────────────── */
+#title-block-header {
+  margin-bottom: 2.2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--nw-border);
+}
+
+#title-block-header.quarto-title-block.default .quarto-title .title {
+  font-size: clamp(1.95rem, 3.6vw, 2.6rem);
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  margin-bottom: 0.6rem;
+}
+
+#title-block-header .subtitle,
+#title-block-header .description {
+  font-size: 1.08rem;
+  line-height: 1.6;
+  color: var(--nw-ink-muted);
+  margin-top: 0.45rem;
+}
+
+#title-block-header .quarto-categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.9rem;
+}
+
+#title-block-header .quarto-title-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.75rem;
+  margin-top: 1.15rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.8rem;
+  color: var(--nw-ink-faint);
+}
+
+#title-block-header .quarto-title-meta-heading {
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--nw-ink-faint);
+  margin-bottom: 0.15rem;
+}
+
+#title-block-header .quarto-title-meta-contents {
+  font-size: 0.84rem;
+  color: var(--nw-ink-muted);
+}
+
+/* ── Category Pills ─────────────────────────────────────────────────────── */
+.quarto-category,
+.listing-category,
+.nw-tag {
+  display: inline-block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem !important;
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: 0.01em;
+  padding: 0.22rem 0.6rem !important;
+  border-radius: 999px !important;
+  background-color: var(--nw-accent-soft) !important;
+  color: var(--nw-accent) !important;
+  border: 1px solid var(--nw-accent-border) !important;
+  text-transform: none !important;
+  opacity: 1 !important;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.listing-category:hover,
+.quarto-listing-category .category:hover {
+  background-color: var(--nw-accent) !important;
+  color: #ffffff !important;
+}
+
+body.quarto-dark .listing-category:hover {
+  color: #0b0f17 !important;
+}
+
+/* Category Sidebar */
+.quarto-listing-category-title {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--nw-ink-faint);
+  margin-bottom: 0.75rem;
+}
+
+.quarto-listing-category .category {
+  font-size: 0.85rem;
+  padding: 0.28rem 0.55rem;
+  border-radius: 6px;
+  color: var(--nw-ink-muted);
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.quarto-listing-category .category.active {
+  color: var(--nw-accent);
+  background-color: var(--nw-accent-soft);
+  font-weight: 600;
+}
+
+/* ── Listings — Clean Editorial Rows (Blog & Recent Writing) ────────────── */
+.quarto-listing-default .quarto-post {
+  background-color: var(--nw-surface);
+  border: 1px solid var(--nw-border);
+  border-radius: 12px;
+  padding: 1.35rem 1.5rem;
+  margin-bottom: 1rem;
+  gap: 1.25rem;
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.quarto-listing-default .quarto-post:hover {
+  transform: translateY(-2px);
+  border-color: var(--nw-accent-border);
+  box-shadow: var(--nw-shadow-md);
+}
+
+.quarto-listing-default .quarto-post .listing-title {
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  font-size: 1.18rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.35rem;
+  color: var(--nw-ink);
+}
+
+.quarto-listing-default .quarto-post .listing-title a {
+  color: var(--nw-ink);
+}
+
+.quarto-listing-default .quarto-post:hover .listing-title a {
+  color: var(--nw-accent);
+}
+
+.quarto-listing-default .quarto-post .listing-description {
+  font-size: 0.94rem;
+  line-height: 1.58;
+  color: var(--nw-ink-muted);
+  margin-bottom: 0.65rem;
+}
+
+.quarto-listing-default .quarto-post .metadata {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem;
+  color: var(--nw-ink-faint);
+}
+
+.quarto-listing-default .quarto-post .listing-categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.5rem;
+}
+
+/* Filter input box in Blog archive */
+.quarto-listing-filter .input-group-text {
+  background-color: var(--nw-surface);
+  border-color: var(--nw-border);
+  color: var(--nw-ink-faint);
+}
+
+.quarto-listing-filter input.search {
+  background-color: var(--nw-surface);
+  border-color: var(--nw-border);
+  color: var(--nw-ink);
+  border-radius: 0 8px 8px 0;
+  font-size: 0.92rem;
+}
+
+.quarto-listing-filter input.search:focus {
+  border-color: var(--nw-accent);
+  box-shadow: 0 0 0 3px var(--nw-accent-soft);
+}
+
+/* ── Listings — Architectural Grid Cards (Projects) ─────────────────────── */
+.quarto-grid-item.card {
+  background-color: var(--nw-surface) !important;
+  border: 1px solid var(--nw-border) !important;
+  border-radius: 14px !important;
+  box-shadow: var(--nw-shadow-sm);
+  overflow: hidden;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.quarto-grid-item.card:hover {
+  transform: translateY(-4px);
+  border-color: var(--nw-accent-border) !important;
+  box-shadow: var(--nw-shadow-md);
+}
+
+.quarto-grid-item .card-body {
+  padding: 1.45rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.quarto-grid-item .card-title {
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  font-size: 1.16rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--nw-ink);
+  margin-bottom: 0.5rem;
+}
+
+.quarto-grid-item:hover .card-title {
+  color: var(--nw-accent);
+}
+
+.quarto-grid-item .card-text {
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--nw-ink-muted);
+  margin-bottom: 1rem;
+}
+
+.quarto-grid-item .listing-categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-bottom: 0.75rem;
+}
+
+.quarto-grid-item .card-attribution {
+  margin-top: auto;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--nw-border);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.76rem;
+  color: var(--nw-ink-faint);
+}
+
+/* ── Code Blocks & Inline Code ──────────────────────────────────────────── */
+p code,
+li code,
+td code {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.84em;
+  padding: 0.14em 0.42em;
+  border-radius: 5px;
+  background-color: var(--nw-surface-subtle);
+  border: 1px solid var(--nw-border);
+}
+
+div.sourceCode {
+  background-color: var(--nw-code-bg) !important;
+  border: 1px solid var(--nw-border);
+  border-radius: 10px;
+  box-shadow: var(--nw-shadow-sm);
+  margin: 1.35rem 0;
+  overflow: hidden;
+}
+
+pre.sourceCode {
+  padding: 1.05rem 1.2rem;
+  margin: 0;
+}
+
+pre > code {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.84rem;
+  line-height: 1.65;
+}
+
+pre:not(.sourceCode) {
+  background-color: var(--nw-code-bg);
+  border: 1px solid var(--nw-border);
+  border-radius: 10px;
+  padding: 1rem 1.2rem;
+  font-size: 0.83rem;
+  line-height: 1.6;
+}
+
+/* Copy code button */
+.code-copy-button {
+  color: var(--nw-ink-faint) !important;
+  opacity: 0.75;
+  transition: opacity 0.15s ease, color 0.15s ease;
+}
+
+.code-copy-button:hover {
+  color: var(--nw-accent) !important;
+  opacity: 1;
+}
+
+/* ── Exercise Solution Accordions (<details>) ───────────────────────────── */
+main details {
+  background-color: var(--nw-surface);
+  border: 1px solid var(--nw-border);
+  border-radius: 12px;
+  padding: 0.85rem 1.2rem;
+  margin: 1.4rem 0;
+  transition: border-color 0.15s ease;
+}
+
+main details[open] {
+  border-color: var(--nw-accent-border);
+  box-shadow: var(--nw-shadow-sm);
+}
+
+main details > summary {
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--nw-accent);
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+main details > summary::-webkit-details-marker {
+  display: none;
+}
+
+main details > summary::before {
+  content: "▸";
+  display: inline-block;
+  font-size: 0.9rem;
+  transition: transform 0.2s ease;
+}
+
+main details[open] > summary::before {
+  transform: rotate(90deg);
+}
+
+main details[open] > summary {
+  margin-bottom: 0.9rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--nw-border);
+}
+
+/* ── Tables, Blockquotes, Callouts & Mermaid ────────────────────────────── */
+main table {
+  border-collapse: separate;
+  border-spacing: 0;
+  width: 100%;
+  border: 1px solid var(--nw-border);
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 1.5rem 0;
+  font-size: 0.92rem;
+}
+
+main table thead th {
+  background-color: var(--nw-surface-subtle);
+  color: var(--nw-ink);
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 0.84rem;
+  letter-spacing: 0.01em;
+  border-bottom: 1px solid var(--nw-border);
+  padding: 0.72rem 1rem;
+}
+
+main table tbody td {
+  padding: 0.68rem 1rem;
+  border-bottom: 1px solid var(--nw-border);
+  color: var(--nw-ink-body);
+}
+
+main table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+main blockquote {
+  border-left: 3px solid var(--nw-accent);
+  background-color: var(--nw-surface);
+  padding: 0.85rem 1.25rem;
+  border-radius: 0 10px 10px 0;
+  color: var(--nw-ink-muted);
+  margin: 1.4rem 0;
+}
+
+.callout {
+  border-radius: 10px !important;
+  background-color: var(--nw-surface) !important;
+  border: 1px solid var(--nw-border) !important;
+  border-left: 3.5px solid var(--nw-accent) !important;
+}
+
+.cell-output-display .mermaid,
+pre.mermaid {
+  background-color: var(--nw-surface);
+  border: 1px solid var(--nw-border);
+  border-radius: 12px;
+  padding: 1.25rem;
+  text-align: center;
+  margin: 1.4rem 0;
+}
+
+main img {
+  border-radius: 10px;
+}
+
+/* ── Table of Contents ──────────────────────────────────────────────────── */
+#TOC {
+  font-size: 0.85rem;
+}
+
+#TOC #toc-title {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--nw-ink-faint);
+  margin-bottom: 0.6rem;
+}
+
+#TOC .nav-link {
+  color: var(--nw-ink-muted);
+  padding-top: 0.2rem;
+  padding-bottom: 0.2rem;
+}
+
+#TOC .nav-link.active,
+#TOC .nav-link:hover {
+  color: var(--nw-accent);
+}
+
+/* ── Custom Card Grids (About & CV) ─────────────────────────────────────── */
+.nw-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+  margin: 1.25rem 0 2rem;
+}
+
+.nw-card {
+  background-color: var(--nw-surface);
+  border: 1px solid var(--nw-border);
+  border-radius: 12px;
+  padding: 1.35rem 1.4rem;
+  box-shadow: var(--nw-shadow-sm);
+  transition: border-color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.nw-card:hover {
+  border-color: var(--nw-accent-border);
+  transform: translateY(-2px);
+  box-shadow: var(--nw-shadow-md);
+}
+
+.nw-card-title,
+.nw-card-title > p {
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--nw-ink);
+  margin: 0 0 0.45rem;
+}
+
+.nw-card > p {
+  font-size: 0.91rem;
+  line-height: 1.6;
+  color: var(--nw-ink-muted);
+  margin: 0;
+}
+
+/* ── CV Timeline & Skill Chips ──────────────────────────────────────────── */
+.nw-cv-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  background-color: var(--nw-surface);
+  border: 1px solid var(--nw-border);
+  border-radius: 12px;
+  padding: 1.2rem 1.45rem;
+  margin-bottom: 2rem;
+  box-shadow: var(--nw-shadow-sm);
+}
+
+.nw-cv-banner > p,
+.nw-cv-banner-text > p {
+  margin: 0;
+}
+
+.nw-cv-banner-text {
+  font-size: 0.94rem;
+  color: var(--nw-ink-muted);
+}
+
+.nw-cv-banner-text strong {
+  color: var(--nw-ink);
+  display: block;
+  font-size: 1.02rem;
+  margin-bottom: 0.15rem;
+}
+
+.nw-timeline {
+  border-left: 2px solid var(--nw-border-strong);
+  padding-left: 1.5rem;
+  margin: 1.25rem 0 2rem;
+}
+
+.nw-timeline-item {
+  position: relative;
+  background-color: var(--nw-surface);
+  border: 1px solid var(--nw-border);
+  border-radius: 12px;
+  padding: 1.25rem 1.4rem;
+  margin-bottom: 1rem;
+  box-shadow: var(--nw-shadow-sm);
+}
+
+.nw-timeline-item ul {
+  margin-top: 0.5rem;
+  margin-bottom: 0;
+  padding-left: 1.15rem;
+}
+
+.nw-timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -1.9rem;
+  top: 1.5rem;
+  width: 11px;
+  height: 11px;
+  border-radius: 999px;
+  background-color: var(--nw-accent);
+  border: 2.5px solid var(--nw-bg);
+}
+
+.nw-timeline-header,
+.nw-timeline-header > p {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+  width: 100%;
+  margin: 0 0 0.25rem;
+}
+
+.nw-timeline-role {
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--nw-ink);
+}
+
+.nw-timeline-org,
+.nw-timeline-org > p {
+  font-size: 0.94rem;
+  font-weight: 500;
+  color: var(--nw-accent);
+  margin: 0;
+}
+
+.nw-timeline-date {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem;
+  color: var(--nw-ink-faint);
+}
+
+.nw-skill-group {
+  background-color: var(--nw-surface);
+  border: 1px solid var(--nw-border);
+  border-radius: 12px;
+  padding: 1.15rem 1.35rem;
+  margin-bottom: 0.9rem;
+}
+
+.nw-skill-label,
+.nw-skill-label > p {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.74rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--nw-ink-faint);
+  margin: 0 0 0.65rem;
+}
+
+.nw-skill-chips,
+.nw-skill-chips > p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0;
+}
+
+.nw-chip {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.8rem;
+  font-weight: 500;
+  padding: 0.28rem 0.7rem;
+  border-radius: 8px;
+  background-color: var(--nw-surface-subtle);
+  color: var(--nw-ink);
+  border: 1px solid var(--nw-border);
+}
+
+/* ── About Page Refinements ─────────────────────────────────────────────── */
+.about-entity .about-links {
+  gap: 0.55rem;
+}
+
+.about-entity .about-links .about-link {
+  border-radius: 999px;
+  padding: 0.4rem 0.95rem;
+  border-color: var(--nw-border-strong);
+  color: var(--nw-ink);
+  background-color: var(--nw-surface);
+  transition: transform 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.about-entity .about-links .about-link:hover {
+  transform: translateY(-1px);
+  border-color: var(--nw-accent);
+  color: var(--nw-accent);
+}
+
+/* ── Footer ─────────────────────────────────────────────────────────────── */
+.nav-footer {
+  border-top: 1px solid var(--nw-border);
+  background-color: var(--nw-bg) !important;
+  color: var(--nw-ink-faint);
+  font-size: 0.84rem;
+  padding: 1.5rem 0;
+  margin-top: 4rem;
+}
+
+.nav-footer a {
+  color: var(--nw-ink-muted);
+}
+
+.nav-footer a:hover {
+  color: var(--nw-accent);
+}
+
+/* ── Responsive Polish ──────────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .nw-hero {
+    padding: 2.2rem 0 2rem;
+  }
+
+  .quarto-listing-default .quarto-post {
+    padding: 1.15rem 1.15rem;
+  }
 }

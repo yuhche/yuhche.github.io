@@ -1,9 +1,11 @@
 ---
-title: "100 Days of Polars - Day 005: Working with Structs - Nested Data Structures"
-author: "NomadC"
+title: "Polars Study Note 05: Working with Structs - Nested Data Structures"
+author: "Yuhua Cheng"
 date: "2026-01-29"
-categories: [polars, data-engineering, 100-days-of-polars]
+categories: [polars, data-engineering, polars-study-notes]
 description: "Understanding how to work with struct columns in Polars for hierarchical and nested data"
+aliases:
+  - /posts/100-days-of-polars/2026-01-29-day005-structs.html
 ---
 
 ## Introduction

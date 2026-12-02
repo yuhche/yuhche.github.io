@@ -1,9 +1,11 @@
 ---
-title: "100 Days of Polars - Day 006: Data Integrity - Handling Nulls and Schema Validation"
-author: "NomadC"
+title: "Polars Study Note 06: Data Integrity - Handling Nulls and Schema Validation"
+author: "Yuhua Cheng"
 date: "2026-02-02"
-categories: [polars, data-engineering, 100-days-of-polars]
+categories: [polars, data-engineering, polars-study-notes]
 description: "Learn to maintain data integrity in Polars through null handling techniques and schema validation strategies"
+aliases:
+  - /posts/100-days-of-polars/2026-02-02-day006-data-integrity.html
 ---
 
 ## Introduction

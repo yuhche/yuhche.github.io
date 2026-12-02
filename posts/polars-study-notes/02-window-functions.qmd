@@ -1,9 +1,11 @@
 ---
-title: "100 Days of Polars - Day 002: Window Functions"
-author: "NomadC"
+title: "Polars Study Note 02: Window Functions"
+author: "Yuhua Cheng"
 date: "2026-01-18"
-categories: [polars, data-engineering, 100-days-of-polars]
+categories: [polars, data-engineering, polars-study-notes]
 description: "Master window functions in Polars for advanced data transformations"
+aliases:
+  - /posts/100-days-of-polars/2026-01-18-day002-window-function.html
 ---
 
 ## Introduction: What Are Window Functions?

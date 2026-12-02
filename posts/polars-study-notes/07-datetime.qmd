@@ -1,10 +1,12 @@
 ---
-title: "100 Days of Polars - Day 007: Date/Time — Parsing, Durations, and Time Zones"
-author: "NomadC"
+title: "Polars Study Note 07: Date/Time — Parsing, Durations, and Time Zones"
+author: "Yuhua Cheng"
 date: "2026-02-03"
-categories: [polars, datetime, 100-days-of-polars]
+categories: [polars, datetime, polars-study-notes]
 description: "Practical guide to parsing dates/times, working with durations, and handling time zones in Polars"
 toc: true
+aliases:
+  - /posts/100-days-of-polars/2026-02-03-day007-datetime.html
 ---
 
 ## Introduction

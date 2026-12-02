@@ -1,0 +1,65 @@
+/*-- scss:defaults --*/
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
+
+// Core palette — Deep Obsidian & Luminous Sky-Cobalt
+$body-bg: #0b0f17;
+$body-color: #cbd5e1;
+$primary: #60a5fa;
+$secondary: #94a3b8;
+$link-color: #60a5fa;
+$link-hover-color: #93c5fd;
+
+// Surfaces & borders (opaque hex for Dart Sass compatibility; translucency handled via CSS vars)
+$card-bg: #111827;
+$border-color: #1e293b;
+$navbar-bg: #0b0f17;
+$navbar-fg: #e2e8f0;
+$navbar-hl: #60a5fa;
+$footer-bg: #0b0f17;
+$footer-fg: #64748b;
+
+// Code & typography
+$font-family-sans-serif: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+$headings-font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+$font-family-monospace: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+$font-size-root: 16px;
+$line-height-base: 1.72;
+$headings-font-weight: 700;
+$headings-color: #f8fafc;
+
+$code-bg: #162032;
+$code-color: #93c5fd;
+$code-block-bg: #0f172a;
+$code-block-border-left: false;
+
+// Callouts & TOC
+$toc-color: #94a3b8;
+$toc-active-border: #60a5fa;
+$toc-inactive-border: #1e293b;
+$callout-border-width: 3px;
+
+/*-- scss:rules --*/
+
+:root {
+  --nw-bg: #0b0f17;
+  --nw-surface: #111827;
+  --nw-surface-subtle: #162032;
+  --nw-surface-hover: #172033;
+  --nw-ink: #f8fafc;
+  --nw-ink-body: #cbd5e1;
+  --nw-ink-muted: #94a3b8;
+  --nw-ink-faint: #64748b;
+  --nw-accent: #60a5fa;
+  --nw-accent-hover: #93c5fd;
+  --nw-accent-soft: rgba(96, 165, 250, 0.12);
+  --nw-accent-border: rgba(96, 165, 250, 0.28);
+  --nw-border: rgba(148, 163, 184, 0.15);
+  --nw-border-strong: rgba(148, 163, 184, 0.28);
+  --nw-nav-bg: rgba(11, 15, 23, 0.82);
+  --nw-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --nw-shadow-md: 0 14px 32px -10px rgba(0, 0, 0, 0.55), 0 2px 8px rgba(0, 0, 0, 0.3);
+  --nw-code-bg: #0f172a;
+  --nw-code-header: #162032;
+  --nw-hero-glow: radial-gradient(ellipse 70% 55% at 50% -10%, rgba(96, 165, 250, 0.14), transparent 70%);
+}

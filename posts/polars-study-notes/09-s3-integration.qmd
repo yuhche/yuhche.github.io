@@ -1,10 +1,12 @@
 ---
-title: "100 Days of Polars - Day 009: Working with S3"
-author: "NomadC"
+title: "Polars Study Note 09: Working with S3"
+author: "Yuhua Cheng"
 date: "2026-02-10"
-categories: [polars, data-engineering, s3, cloud, 100-days-of-polars]
+categories: [polars, data-engineering, s3, cloud, polars-study-notes]
 description: "How to read, scan, and analyze Parquet data on S3 directly from Polars — with lazy evaluation, anonymous access, and streaming"
 toc: true
+aliases:
+  - /posts/100-days-of-polars/2026-02-10-day009-s3-integration.html
 ---
 
 ## Introduction

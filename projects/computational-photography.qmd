@@ -8,8 +8,8 @@ categories: [Computational Photography, Halide, C++]
 A project exploring computational photography and high-performance image processing using [Halide](https://halide-lang.org/), a domain-specific language designed to make it easier to write high-performance image processing code. The project includes solutions for the MIT course 6.815/6.865 (Digital & Computational Photography) and a standalone repository containing various image processing algorithms.
 
 **Repositories:** 
-- [digital-nomad-cheng/MIT-6.815](https://github.com/digital-nomad-cheng/MIT-6.815)
-- [digital-nomad-cheng/Halide_Image_Process](https://github.com/digital-nomad-cheng/Halide_Image_Process)
+- [yuhche/MIT-6.815](https://github.com/yuhche/MIT-6.815)
+- [yuhche/Halide_Image_Process](https://github.com/yuhche/Halide_Image_Process)
 
 ## Key Learning Outcomes
 

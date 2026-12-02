@@ -7,7 +7,7 @@ categories: [Computer Vision, PyTorch, Landmark Detection, Edge AI, ncnn]
 
 A full end-to-end implementation of dense iris landmark localization using a CNN trained exclusively on **synthesized eye images** and evaluated on real cropped eyes.
 
-**Repository:** [digital-nomad-cheng/Iris_Landmarks_PyTorch](https://github.com/digital-nomad-cheng/Iris_Landmarks_PyTorch)
+**Repository:** [yuhche/Iris_Landmarks_PyTorch](https://github.com/yuhche/Iris_Landmarks_PyTorch)
 
 ```{mermaid}
 flowchart LR
@@ -55,7 +55,7 @@ The `onnx2ncnn/` folder contains the full deployment pipeline for running the ir
 3. **Model simplification** — `onnxsim` eliminates redundant nodes, producing a clean graph for conversion.
 4. **Conversion to ncnn** — `onnx2ncnn.sh` calls the `onnx2ncnn` tool to produce `iris_lnet.param` (graph definition) and `iris_lnet.bin` (weights), ready to be loaded by any ncnn C++ or Android/iOS application.
 
-🔗 [View `onnx2ncnn/`](https://github.com/digital-nomad-cheng/Iris_Landmarks_PyTorch/tree/master/onnx2ncnn)
+🔗 [View `onnx2ncnn/`](https://github.com/yuhche/Iris_Landmarks_PyTorch/tree/master/onnx2ncnn)
 
 This makes the project a complete research-to-deployment story: from synthetic data and model training all the way to an optimised binary running on an edge CPU.
 

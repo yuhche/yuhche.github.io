@@ -1,12 +1,14 @@
 ---
 title: "Tutorials"
-subtitle: "Step-by-step guides and tutorials."
+subtitle: "Step-by-step guides and hands-on walkthroughs."
 listing:
   contents: "."
   sort: "date desc"
   type: default
+  fields: [date, title, description, categories, reading-time]
   categories: true
   sort-ui: false
-  filter-ui: false
+  filter-ui: true
 page-layout: full
+title-block-banner: false
 ---

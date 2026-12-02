@@ -1,0 +1,16 @@
+<div id="nw-progress" aria-hidden="true"></div>
+<script>
+(function () {
+  var bar = document.getElementById("nw-progress");
+  if (!bar) return;
+  function update() {
+    var doc = document.documentElement;
+    var scrollTop = window.scrollY || doc.scrollTop;
+    var maxScroll = doc.scrollHeight - doc.clientHeight;
+    bar.style.width = maxScroll > 0 ? Math.min(100, (scrollTop / maxScroll) * 100) + "%" : "0%";
+  }
+  window.addEventListener("scroll", update, { passive: true });
+  window.addEventListener("resize", update, { passive: true });
+  update();
+})();
+</script>

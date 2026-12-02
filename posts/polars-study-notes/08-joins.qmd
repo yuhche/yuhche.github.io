@@ -1,10 +1,12 @@
 ---
-title: "100 Days of Polars - Day 008: Join"
-author: "NomadC"
+title: "Polars Study Note 08: Joins"
+author: "Yuhua Cheng"
 date: "2026-02-08"
-categories: [polars, data-engineering, joins, 100-days-of-polars]
+categories: [polars, data-engineering, joins, polars-study-notes]
 description: "Comprehensive guide to all join types in Polars with practical examples"
 toc: true
+aliases:
+  - /posts/100-days-of-polars/2026-02-08-day008-joins.html
 ---
 
 ## Introduction

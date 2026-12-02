@@ -7,7 +7,7 @@ categories: [ML Compilation, Edge AI, C++]
 
 A project course where I explored machine learning compilation by integrating [ncnn](https://github.com/tencent/ncnn) — a high-performance inference engine for mobile — into [Apache TVM](https://tvm.apache.org/) using its BYOC (Bring Your Own Codegen) framework.
 
-**Repository:** [digital-nomad-cheng/Integrate_ncnn_with_TVM](https://github.com/digital-nomad-cheng/Integrate_ncnn_with_TVM)
+**Repository:** [yuhche/Integrate_ncnn_with_TVM](https://github.com/yuhche/Integrate_ncnn_with_TVM)
 
 📄 **Report:** [Project Course Report (PDF)](ncnn_apache_tvm.pdf)
 

@@ -1,12 +1,14 @@
 ---
 title: "Notes"
-subtitle: "Notes on books, lectures, and other learnings."
+subtitle: "Structured notes on papers, books, and lectures."
 listing:
   contents: "."
   sort: "date desc"
   type: default
+  fields: [date, title, description, categories, reading-time]
   categories: true
   sort-ui: false
-  filter-ui: false
+  filter-ui: true
 page-layout: full
+title-block-banner: false
 ---

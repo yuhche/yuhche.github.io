@@ -1,9 +1,11 @@
 ---
-title: "100 Days of Polars - Day 001: Polars Selectors"
-author: "NomadC"
+title: "Polars Study Note 01: Selectors"
+author: "Yuhua Cheng"
 date: "2026-01-17"
-categories: [polars, data-engineering, 100-days-of-polars]
+categories: [polars, data-engineering, polars-study-notes]
 description: "Polars selectors for efficient column selection"
+aliases:
+  - /posts/100-days-of-polars/2026-01-17-day001-selectors.html
 ---
 
 ## Introduction

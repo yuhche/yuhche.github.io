@@ -1,9 +1,11 @@
 ---
-title: "100 Days of Polars - Day 004: Working with Lists - explode, implode, and List Operations"
-author: "NomadC"
+title: "Polars Study Note 04: Working with Lists - explode, implode, and List Operations"
+author: "Yuhua Cheng"
 date: "2026-01-28"
-categories: [polars, data-engineering, 100-days-of-polars]
+categories: [polars, data-engineering, polars-study-notes]
 description: "Understanding how to work with nested list data in Polars using explode, implode, and list operations"
+aliases:
+  - /posts/100-days-of-polars/2026-01-28-day004-explode-lists.html
 ---
 
 ## Introduction

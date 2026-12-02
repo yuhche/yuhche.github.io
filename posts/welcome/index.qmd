@@ -1,8 +1,9 @@
 ---
 title: "Welcome To My Blog"
-author: "NomadC"
+author: "Yuhua Cheng"
 date: "2025-08-02"
 categories: [news]
+description: "An introduction to Talos — documenting my learning journey across computer vision, edge ML, ML compilation, and modern data tooling."
 ---
 
 Welcome! I'm a machine learning engineer focused on computer vision and efficient ML on edge devices.

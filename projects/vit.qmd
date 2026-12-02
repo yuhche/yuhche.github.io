@@ -7,7 +7,7 @@ categories: [ViT, Transformers, PyTorch]
 
 A hands-on study of Vision Transformers, progressing from foundational attention mechanisms to state-of-the-art architectures for classification, detection, and segmentation.
 
-**Repository:** [digital-nomad-cheng/vit](https://github.com/digital-nomad-cheng/vit)
+**Repository:** [yuhche/vit](https://github.com/yuhche/vit)
 
 ```{mermaid}
 flowchart LR
@@ -27,25 +27,25 @@ flowchart LR
 
 Core multi-head self-attention and positional encoding, implemented from scratch in a Jupyter notebook. Covers the building blocks that power all subsequent projects.
 
-🔗 [View code](https://github.com/digital-nomad-cheng/vit/blob/main/01_transformer_attention.ipynb)
+🔗 [View code](https://github.com/yuhche/vit/blob/main/01_transformer_attention.ipynb)
 
 ### 02 — ViT on CIFAR-10
 
 Vision Transformer (ViT) image classification on CIFAR-10. Also includes a Transformer-in-Transformer (TNT) variant trained on MNIST, exploring nested tokenisation at both patch and pixel levels.
 
-🔗 [View code](https://github.com/digital-nomad-cheng/vit/tree/main/02_vit_cifar10)
+🔗 [View code](https://github.com/yuhche/vit/tree/main/02_vit_cifar10)
 
 ### 03 — DETR on VisDrone
 
 DEtection TRansformer (DETR) fine-tuned for aerial object detection on the VisDrone dataset. The architecture was rewritten to exactly match the official Facebook DETR implementation, enabling direct loading of pretrained weights and head-only fine-tuning for faster convergence.
 
-🔗 [View code](https://github.com/digital-nomad-cheng/vit/tree/main/03_detr_visdrone)
+🔗 [View code](https://github.com/yuhche/vit/tree/main/03_detr_visdrone)
 
 ### 04 — SegFormer on ADE20K
 
 SegFormer B0 semantic segmentation on ADE20K. Combines hierarchical Transformer encoders with lightweight MLP decoders for efficient dense prediction.
 
-🔗 [View code](https://github.com/digital-nomad-cheng/vit/tree/main/04_segformer_ade20k)
+🔗 [View code](https://github.com/yuhche/vit/tree/main/04_segformer_ade20k)
 
 ## References
 

@@ -1,9 +1,11 @@
 ---
-title: "100 Days of Polars - Day 003: map_elements vs map_batches vs Native Expressions"
-author: "NomadC"
+title: "Polars Study Note 03: map_elements vs map_batches vs Native Expressions"
+author: "Yuhua Cheng"
 date: "2026-01-19"
-categories: [polars, data-engineering, 100-days-of-polars]
+categories: [polars, data-engineering, polars-study-notes]
 description: "Understanding when to use map_elements, map_batches, and native Polars expressions"
+aliases:
+  - /posts/100-days-of-polars/2026-01-19-day003-map-functions.html
 ---
 
 ## Introduction

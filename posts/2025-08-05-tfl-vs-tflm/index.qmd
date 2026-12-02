@@ -1,8 +1,9 @@
 ---
 title: "Difference between TFLite Python API vs TFLite Micro Python API"
-author: "NomadC"
+author: "Yuhua Cheng"
 date: "2025-08-05"
 categories: [tflite, tflite-micro, code, tinyml]
+description: "Comparing the TFLite (LiteRT) and TFLite Micro Python APIs on YOLOv8n — API differences, inference speed, and why their quantized outputs diverge."
 image: "image.jpg"
 ---
 
@@ -118,7 +119,7 @@ They provide a [script](https://github.com/ultralytics/ultralytics/blob/main/exa
 I make another class that subclass the YOLOv8TFLite example but using tflite-micro python package to do the inference.
 
 
-If you are interested to follow the example you can refer my repo [tflite_vs_tflite-micro](https://github.com/digital-nomad-cheng/tflite_vs_tflite-micro).
+If you are interested to follow the example you can refer my repo [tflite_vs_tflite-micro](https://github.com/yuhche/tflite_vs_tflite-micro).
 
 
 ### Inference Speed
