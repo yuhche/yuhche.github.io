@@ -1,5 +1,9 @@
 [
   {
+    "listing": "/series/tutorials/index.html",
+    "items": []
+  },
+  {
     "listing": "/projects.html",
     "items": [
       "/projects/vit.html",
@@ -7,14 +11,6 @@
       "/projects/ncnn-tvm.html",
       "/projects/iris-landmarks.html"
     ]
-  },
-  {
-    "listing": "/series/notes/index.html",
-    "items": []
-  },
-  {
-    "listing": "/series/tutorials/index.html",
-    "items": []
   },
   {
     "listing": "/index.html",
@@ -31,5 +27,9 @@
       "/posts/2025-08-05-tfl-vs-tflm/index.html",
       "/posts/welcome/index.html"
     ]
+  },
+  {
+    "listing": "/series/notes/index.html",
+    "items": []
   }
 ]
