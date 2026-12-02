@@ -2,7 +2,12 @@
 title: "Latest"
 subtitle: "Latest posts, tutorials, and notes."
 listing:
-  contents: posts
+  contents:
+    - posts
+    - series/tutorials
+    - "!series/tutorials/index.qmd"
+    - series/notes
+    - "!series/notes/index.qmd"
   sort: "date desc"
   type: default
   categories: true

@@ -64,15 +64,14 @@ df_times = pl.DataFrame({
 # Duration (typed) and total seconds (numeric)
 df_dur = df_times.with_columns([
     (pl.col("end") - pl.col("start")).alias("duration"),
-    ((pl.col("end") - pl.col("start")).cast(pl.Int64) / 1_000_000_000).alias("duration_seconds")
+    (pl.col("end") - pl.col("start")).dt.total_seconds().alias("duration_seconds")
 ])
 
 print(df_dur)
 ```
 
 Notes:
-- Casting a duration to `Int64` yields the underlying integer (nanoseconds), so dividing by `1_000_000_000` gives seconds.
-- You can similarly compute minutes/hours by dividing by `60` or `3600`.
+- Use `.dt.total_seconds()` (or `.dt.total_minutes()` / `.dt.total_hours()`) instead of casting to `Int64`, since `pl.Datetime` defaults to microseconds (`us`) rather than nanoseconds (`ns`).
 
 ## Unix timestamps
 
@@ -155,6 +154,8 @@ Offset strings: `d` (days), `w` (weeks), `mo` (months), `y` (years), `h` (hours)
 Use `is_between` for efficient date range filtering:
 
 ```python
+from datetime import datetime
+
 start = pl.lit(datetime(2026, 2, 1))
 end = pl.lit(datetime(2026, 2, 28))
 
@@ -216,28 +217,29 @@ events = pl.DataFrame({
 <summary>Click to see solution</summary>
 
 ```python
+from zoneinfo import ZoneInfo
+
 # Solution (one approach)
 events_parsed = events.with_columns([
     pl.col("start").str.strptime(pl.Datetime, "%Y-%m-%d %H:%M:%S").alias("start"),
     pl.col("end").str.strptime(pl.Datetime, "%Y-%m-%d %H:%M:%S").alias("end")
 ])
 
-# Assign tz per-row using map_elements, then convert to UTC
-events_tz = events_parsed.with_columns([
+# Assign tz per-row and convert to UTC using ZoneInfo
+events_utc = events_parsed.with_columns([
     pl.struct(["start", "tz"]).map_elements(
-        lambda x: x["start"].dt.replace_time_zone(x["tz"])
-    ).alias("start_tz"),
+        lambda x: x["start"].replace(tzinfo=ZoneInfo(x["tz"])).astimezone(ZoneInfo("UTC")),
+        return_dtype=pl.Datetime("us", "UTC"),
+    ).alias("start_utc"),
     pl.struct(["end", "tz"]).map_elements(
-        lambda x: x["end"].dt.replace_time_zone(x["tz"])
-    ).alias("end_tz")
-]).with_columns([
-    pl.col("start_tz").dt.convert_time_zone("UTC").alias("start_utc"),
-    pl.col("end_tz").dt.convert_time_zone("UTC").alias("end_utc")
+        lambda x: x["end"].replace(tzinfo=ZoneInfo(x["tz"])).astimezone(ZoneInfo("UTC")),
+        return_dtype=pl.Datetime("us", "UTC"),
+    ).alias("end_utc"),
 ])
 
 # Duration in minutes
-events_final = events_tz.with_columns(
-    ((pl.col("end_utc") - pl.col("start_utc")).cast(pl.Int64) / 1_000_000_000 / 60).alias("duration_minutes")
+events_final = events_utc.with_columns(
+    (pl.col("end_utc") - pl.col("start_utc")).dt.total_minutes().alias("duration_minutes")
 )
 
 print(events_final.select(["event_id", "duration_minutes"]))

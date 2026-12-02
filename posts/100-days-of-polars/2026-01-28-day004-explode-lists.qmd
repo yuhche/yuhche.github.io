@@ -21,7 +21,7 @@ df = pl.DataFrame({
         ["laptop", "mouse", "keyboard"],
         ["phone"],
         ["tablet", "headphones"]
-    ]                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         
+    ]
 })
 
 print(df)
@@ -187,7 +187,7 @@ print(df_sliced)
 
 # Get all items except the first
 df_tail = df.with_columns(
-    pl.col("purchases").list.tail(-1).alias("rest")
+    pl.col("purchases").list.slice(1).alias("rest")
 )
 ```
 
@@ -206,11 +206,11 @@ df_numbers = pl.DataFrame({
     "values": [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
 })
 
-# Square all values in each list
-df_squared = df_numbers.with_columns(
+# Double all values in each list
+df_doubled = df_numbers.with_columns(
     pl.col("values").list.eval(pl.element() * 2).alias("doubled")
 )
-print(df_squared)
+print(df_doubled)
 ```
 
 ### Concatenating Lists

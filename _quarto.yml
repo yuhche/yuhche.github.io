@@ -1,9 +1,15 @@
 project:
   type: website
   output-dir: docs
+  render:
+    - "*.qmd"
+    - "posts/"
+    - "projects/"
+    - "series/"
 
 website:
   title: "Nomad's Wonderland"
+  site-url: https://digital-nomad-cheng.github.io
   favicon: favicon.png
   open-graph: true
   twitter-card: true
@@ -13,10 +19,11 @@ website:
         text: Latest
       - href: projects.qmd
         text: Projects
-      - href: series/tutorials/index.qmd
-        text: Tutorials
-      - href: series/notes/index.qmd
-        text: Notes
+      # Uncomment once tutorials or notes are added:
+      # - href: series/tutorials/index.qmd
+      #   text: Tutorials
+      # - href: series/notes/index.qmd
+      #   text: Notes
       - href: cv.qmd
         text: CV
       - href: about.qmd

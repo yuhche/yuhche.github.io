@@ -36,13 +36,17 @@ df.select(cs.numeric())
 There are mainly three types of selectors in polars, 
 1. type based - you select columns based on data type;
 2. pattern based - select columns based on pattern matching;
-3. set logic selectors - combing multiple selectors together.
+3. set logic selectors - combining multiple selectors together.
 
 We will look at them by category
 
 ## Type Based Selectors
 ### `cs.numeric()`
+Selects all integer and floating-point columns (e.g., `Int64`, `Float64`).
+
 ### `cs.string()`
+Selects all UTF-8 string columns (`String` / `Utf8`).
+
 ### `cs.temporal()`
 Selector targets columns with time-based data type.
 ```python
@@ -83,7 +87,11 @@ df.select(cs.by_name("id", "category"))
 
 ```
 ### `cs.by_dtype()`
-- Selecting columns by data type
+- Selecting columns by specific Polars data type(s)
+
+```python
+df.select(cs.by_dtype(pl.Int64, pl.Float64))
+```
 
 ## Pattern-based Selectors
 
@@ -141,7 +149,7 @@ df.select(target_cols)
 features = cs.numeric() - cs.by_name("user_id", "target_label")
 
 df.with_columns(
-    features.standardize()
+    (features - features.mean()) / features.std()
 )
 ```
 - Complement (`~`)

@@ -43,7 +43,7 @@ with this one instead:
 
   pl.col("text").map_elements(lambda x: x.upper()).alias("uppercase")
 ```
-The reason for this warning is unlike native polars expressions, map_elements are not parallelized and usually involves data copy betten polars's rust engine and python interpreter.
+The reason for this warning is that unlike native Polars expressions, `map_elements` is not parallelized and usually involves data copying between Polars's Rust engine and the Python interpreter.
 When we use the suggested code, time performance increased more than 3x for this small dataset and simple task.
 ```python
 t0 = time.time()
@@ -56,7 +56,7 @@ print(f"native expression: {t1-t0}")
 
 ## map_batches
 
-`map_batches` is another tool that applies a Python function to batches (chunks) of data in polars. It's a middle group beteewn `map_elements` and native expression. It also allows using numpy/other libraries on chunks, so it might be much faster than native expression when these library are highly optimized.
+`map_batches` is another tool that applies a Python function to batches (chunks) of data in Polars. It's a middle ground between `map_elements` and native expressions. It also allows using NumPy or other libraries on chunks, so it can be faster than native expressions when those libraries are highly optimized.
 
 Let's look at an example below:
 ```python
@@ -128,7 +128,7 @@ map_elements (1M rows):     0.6927 seconds
 Native expression (1M rows): 0.0621 seconds
 map_batches (1M rows): 0.4327 seconds
 ```
-The result reverted, the number of groups decies how many context switches polars has to perform from rust engine to numpy. The more complicate the logic is, the more benefits native expression will bring.
+The result reversed: the number of groups decides how many context switches Polars has to perform between the Rust engine and NumPy. The more complicated the logic or the more groups there are, the more benefits native expressions will bring.
 
 
 ## Resources

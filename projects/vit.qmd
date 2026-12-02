@@ -59,4 +59,4 @@ SegFormer B0 semantic segmentation on ADE20K. Combines hierarchical Transformer 
 
 ## Tech Stack
 
-Python · PyTorch · uv · 
+Python · PyTorch · uv

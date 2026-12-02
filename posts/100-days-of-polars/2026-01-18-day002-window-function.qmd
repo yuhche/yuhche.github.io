@@ -18,11 +18,10 @@ Window function allows you to:
 - Perform time-based calculations
 
 Window function can be used through `.over()` in polars.
-You can achive the result as window function with `group_by` and `join` in polars.
+You can achieve the same result as a window function with `group_by` and `join` in Polars.
 
 ```python
 import polars as pl
-from polars import window_function as wf
 
 df = pl.DataFrame({
     "department": ["Sales", "Sales", "Sales", "Engineering", "Engineering", "Engineering"],
@@ -97,7 +96,6 @@ df.sort("salary").with_columns(
 
 ```python
 import polars as pl
-from datetime import datetime
 
 sales_df = pl.DataFrame({
     "region": ["North", "North", "North", "South", "South", "South", "East", "East"],
@@ -120,9 +118,8 @@ sales_df = pl.DataFrame({
 ```python
 # Task 1: Percentage of regional total
 sales_df.with_columns(
-    region_total=pl.col("sales").sum().over("region"),
-    pct_of_region=(pl.col("sales") / pl.col("region_total")) * 100
-).drop("region_total")
+    pct_of_region=(pl.col("sales") / pl.col("sales").sum().over("region")) * 100
+)
 
 # Task 2: Rank within region
 sales_df.with_columns(

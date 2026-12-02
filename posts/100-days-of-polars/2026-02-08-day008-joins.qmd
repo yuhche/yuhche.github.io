@@ -450,16 +450,18 @@ active_users = users.join(
 active_pct = len(active_users) / len(users) * 100
 print(f"Active users: {len(active_users)}/{len(users)} ({active_pct:.1f}%)")
 
-# Task 4: User order summary (groupby with left join for all users)
+# Task 4: User order summary (groupby with right join for all users)
 user_summary = orders.group_by("user_id").agg([
-    pl.count().alias("total_orders"),
+    pl.len().alias("total_orders"),
     pl.col("total").sum().alias("total_spent"),
     pl.col("total").mean().alias("avg_order_value"),
 ]).join(
     users.select("user_id", "email"),
     on="user_id",
     how="right"  # Keep all users even without orders
-).fill_null(0).select([
+).with_columns(
+    pl.col("total_orders", "total_spent", "avg_order_value").fill_null(0)
+).select([
     "user_id", "email", "total_orders", "total_spent", "avg_order_value"
 ])
 print(user_summary)

@@ -29,7 +29,7 @@ The TFLite was previously decoupled from TensorFlow and was a standalone library
 1. Loading model:
     
     ```python
-    from ai-edge-litert.interpreter import Interpreter
+    from ai_edge_litert.interpreter import Interpreter
     interpreter = Interpreter(model_path=model)
     ```
 2. Allocate tensors: 
@@ -141,15 +141,16 @@ Compared to TFLite python package, the TFLite Micro python package is much slowe
 
 <div class="images-row">
 
-![Image 1 Caption](tfl_result.png){.border}
-![Image 2 Caption](tflm_result.png){.border}
+![TFLite (LiteRT) output](tfl_result.png){.border}
+![TFLite Micro output](tflm_result.png){.border}
 
 </div>
-If you observe in detail, you could see that the bounding box of the bus is different and tflite predicts 0.34 confidence for the cut off person while tflite-micro predicts 0.39.
+
+If you observe in detail, you can see that the bounding box of the bus is different, and TFLite predicts 0.34 confidence for the cut-off person while TFLite Micro predicts 0.39.
 
 ## Conclusion
 
-From the example above, we could see that due to the implementation difference TFLite Python API and TFLite Micro Python produced different result. I have seen worse cases than where the tflite result and tflite-micro result diverge a lot this from my past experience.
-My suggestion is if you want to check or reproduce your embedded tflite-micro result with python script, **tflite-micro python package is a better choice than tflite python package**. But due to the slow inference speed of tflite-micro package, **it's not suitable for evaluation the whole evaluation dataset.**
+From the example above, we can see that due to implementation differences, the TFLite Python API and the TFLite Micro Python API produce different results. In my past experience, I have seen even worse cases where the TFLite and TFLite Micro results diverge significantly.
+My suggestion is that if you want to verify or reproduce your embedded TFLite Micro results with a Python script, **the TFLite Micro Python package is a better choice than the TFLite Python package**. However, due to its slow inference speed on PC, **it's not suitable for evaluating an entire validation dataset.**
 
 

@@ -1,8 +1,5 @@
 ---
-title: "[Curriculum Vitae](files/cv.pdf)"
-format:
-  html:
-    css: styles.css
+title: "Curriculum Vitae"
 ---
 
 ::: {.callout-tip appearance="simple"}
