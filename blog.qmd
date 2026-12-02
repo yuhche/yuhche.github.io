@@ -1,6 +1,6 @@
 ---
-title: "Blog"
-subtitle: "Deep dives, benchmarks, and engineering notes on edge ML, computer vision, and Polars."
+title: "Writing"
+subtitle: "Deep dives, benchmarks, and study notes on edge ML, computer vision, and Polars."
 listing:
   contents:
     - posts

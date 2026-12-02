@@ -4,96 +4,89 @@ subtitle: "Machine Learning Engineer — Computer Vision & Efficient Edge AI"
 toc: true
 ---
 
-::: {.nw-cv-banner}
-::: {.nw-cv-banner-text}
-**Prefer a printable copy?**
-Download the full PDF version of my resume.
-:::
-[Download CV (PDF) →](files/cv.pdf){.nw-btn .nw-btn-primary}
-:::
+```{=html}
+<div class="t-cv-bar">
+  <div class="t-cv-bar-info">
+    <strong>Yuhua Cheng</strong>
+    <span>Machine Learning Engineer · Based in Sweden</span>
+  </div>
+  <a href="files/cv.pdf" class="t-btn t-btn-ink">Download PDF →</a>
+</div>
+```
 
 ## Experience
 
-::: {.nw-timeline}
-
-::: {.nw-timeline-item}
-::: {.nw-timeline-header}
-[Machine Learning Engineer]{.nw-timeline-role}
-[June 2024 – Present]{.nw-timeline-date}
-:::
-::: {.nw-timeline-org}
-Verisure Innovation AB · Sweden
-:::
-- Building computer vision and efficient deep learning solutions for resource-constrained edge devices.
-:::
-
-:::
+```{=html}
+<div class="t-cv-list">
+  <div class="t-cv-row">
+    <div class="t-cv-period">Jun 2024 – Present</div>
+    <div>
+      <div class="t-cv-role">Machine Learning Engineer</div>
+      <div class="t-cv-org">Verisure Innovation AB · Sweden</div>
+      <ul>
+        <li>Building computer vision and efficient deep learning solutions for resource-constrained edge devices.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+```
 
 ## Education
 
-::: {.nw-timeline}
-
-::: {.nw-timeline-item}
-::: {.nw-timeline-header}
-[M.Sc. in High Performance Computing]{.nw-timeline-role}
-[Chalmers University of Technology]{.nw-timeline-date}
-:::
-::: {.nw-timeline-org}
-Gothenburg, Sweden
-:::
-:::
-
-::: {.nw-timeline-item}
-::: {.nw-timeline-header}
-[B.Eng. in Electrical Engineering]{.nw-timeline-role}
-[Beijing Normal University]{.nw-timeline-date}
-:::
-::: {.nw-timeline-org}
-Beijing, China
-:::
-:::
-
-:::
+```{=html}
+<div class="t-cv-list">
+  <div class="t-cv-row">
+    <div class="t-cv-period">Master's Degree</div>
+    <div>
+      <div class="t-cv-role">M.Sc. in High Performance Computing</div>
+      <div class="t-cv-org">Chalmers University of Technology · Gothenburg, Sweden</div>
+    </div>
+  </div>
+  <div class="t-cv-row">
+    <div class="t-cv-period">Bachelor's Degree</div>
+    <div>
+      <div class="t-cv-role">B.Eng. in Electrical Engineering</div>
+      <div class="t-cv-org">Beijing Normal University · Beijing, China</div>
+    </div>
+  </div>
+</div>
+```
 
 ## Technical Skills
 
-::: {.nw-skill-group}
-::: {.nw-skill-label}
-Specialization
-:::
-::: {.nw-skill-chips}
-[Digital Image Processing]{.nw-chip}
-[Computer Vision]{.nw-chip}
-[Object Detection]{.nw-chip}
-[Object Segmentation]{.nw-chip}
-[Edge Computing]{.nw-chip}
-[Efficient ML]{.nw-chip}
-:::
-:::
-
-::: {.nw-skill-group}
-::: {.nw-skill-label}
-Frameworks & Compilers
-:::
-::: {.nw-skill-chips}
-[PyTorch]{.nw-chip}
-[TensorFlow]{.nw-chip}
-[Keras]{.nw-chip}
-[TFLite / LiteRT]{.nw-chip}
-[TFLite Micro]{.nw-chip}
-[Apache TVM]{.nw-chip}
-[ncnn]{.nw-chip}
-[Halide]{.nw-chip}
-[OpenCV]{.nw-chip}
-:::
-:::
-
-::: {.nw-skill-group}
-::: {.nw-skill-label}
-Languages
-:::
-::: {.nw-skill-chips}
-[Python]{.nw-chip}
-[C++]{.nw-chip}
-:::
-:::
+```{=html}
+<div class="t-cv-list">
+  <div class="t-skill-row">
+    <div class="t-skill-cat">Specialization</div>
+    <div class="t-skill-tags">
+      <span class="t-chip">Digital Image Processing</span>
+      <span class="t-chip">Computer Vision</span>
+      <span class="t-chip">Object Detection</span>
+      <span class="t-chip">Object Segmentation</span>
+      <span class="t-chip">Edge Computing</span>
+      <span class="t-chip">Efficient ML</span>
+    </div>
+  </div>
+  <div class="t-skill-row">
+    <div class="t-skill-cat">Frameworks</div>
+    <div class="t-skill-tags">
+      <span class="t-chip">PyTorch</span>
+      <span class="t-chip">TensorFlow</span>
+      <span class="t-chip">Keras</span>
+      <span class="t-chip">TFLite / LiteRT</span>
+      <span class="t-chip">TFLite Micro</span>
+      <span class="t-chip">Apache TVM</span>
+      <span class="t-chip">ncnn</span>
+      <span class="t-chip">Halide</span>
+      <span class="t-chip">OpenCV</span>
+    </div>
+  </div>
+  <div class="t-skill-row">
+    <div class="t-skill-cat">Languages</div>
+    <div class="t-skill-tags">
+      <span class="t-chip">Python</span>
+      <span class="t-chip">C++</span>
+    </div>
+  </div>
+</div>
+```

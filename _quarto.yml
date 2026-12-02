@@ -25,7 +25,7 @@ website:
       - href: index.qmd
         text: Home
       - href: blog.qmd
-        text: Blog
+        text: Writing
       - href: projects.qmd
         text: Projects
       # Uncomment once tutorials or notes are added:
@@ -73,4 +73,5 @@ format:
     toc: true
     toc-depth: 3
     toc-title: "On this page"
+    include-in-header: _includes/head.html
     include-after-body: _includes/progress.html

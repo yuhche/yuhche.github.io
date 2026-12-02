@@ -22,45 +22,63 @@ listing:
       - "!series/notes/index.qmd"
     type: default
     sort: "date desc"
-    max-items: 5
+    max-items: 6
     fields: [date, title, description, categories, reading-time]
     categories: false
     sort-ui: false
     filter-ui: false
 ---
 
-::: {.nw-hero}
+```{=html}
+<div class="t-hero">
+  <div class="t-kicker">
+    <span class="t-kicker-rule"></span>
+    <span>Yuhua Cheng · Computer Vision &amp; Edge AI · Sweden</span>
+  </div>
+  <h1 class="t-hero-title">Engineering vision systems <em>for the edge.</em></h1>
+  <p class="t-hero-lead">
+    I am a machine learning engineer working across image signal processing, object detection, segmentation, and efficient on-device inference. This is my technical notebook on computer vision, ML compilers, and data tooling.
+  </p>
+  <div class="t-hero-nav">
+    <a href="blog.html" class="t-btn t-btn-ink">Read the journal →</a>
+    <div class="t-inline-links">
+      <a href="projects.html">Projects</a>
+      <a href="cv.html">Curriculum Vitae</a>
+      <a href="https://github.com/yuhche">GitHub ↗</a>
+    </div>
+  </div>
+</div>
 
-::: {.nw-eyebrow}
-<span class="nw-eyebrow-dot"></span> ML Engineer · Computer Vision & Edge AI · Sweden
-:::
-
-<h1 class="nw-hero-title">Building fast vision systems for the edge.</h1>
-
-<p class="nw-hero-lead">
-I'm <strong>Yuhua Cheng</strong>, a machine learning engineer working on image signal processing, object detection, segmentation, and efficient on-device inference. This blog documents my experiments in computer vision, ML compilers, and data engineering.
-</p>
-
-::: {.nw-hero-actions}
-[Read the blog →](blog.qmd){.nw-btn .nw-btn-primary}
-[Explore projects](projects.qmd){.nw-btn .nw-btn-ghost}
-[About & CV](cv.qmd){.nw-btn .nw-btn-ghost}
-:::
-
-:::
-
-::: {.nw-section-header}
-## Selected Projects
-[All projects →](projects.qmd){.nw-section-link}
-:::
+<div class="t-section-head">
+  <div class="t-section-label">
+    <span class="t-section-num">01</span>
+    <span class="t-section-title">Selected Projects</span>
+  </div>
+  <a href="projects.html" class="t-section-link">All projects →</a>
+</div>
+```
 
 ::: {#featured-projects}
 :::
 
-::: {.nw-section-header}
-## Recent Writing
-[All articles →](blog.qmd){.nw-section-link}
-:::
+```{=html}
+<div class="t-section-head">
+  <div class="t-section-label">
+    <span class="t-section-num">02</span>
+    <span class="t-section-title">Recent Writing</span>
+  </div>
+  <a href="blog.html" class="t-section-link">Full archive →</a>
+</div>
+```
 
 ::: {#latest-posts}
 :::
+
+```{=html}
+<div class="t-colophon">
+  <p class="t-colophon-text">
+    <strong>Talos</strong> — named after the bronze automaton forged by Hephaestus to patrol Crete autonomously. A fitting emblem for machines that see, decide, and act on small hardware at the edge.
+  </p>
+  <a href="about.html" class="t-colophon-link">About &amp; story →</a>
+</div>
+```
