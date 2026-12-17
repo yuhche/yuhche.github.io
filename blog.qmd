@@ -1,21 +1,44 @@
 ---
 title: "Writing"
-subtitle: "Deep dives, benchmarks, and study notes on edge ML, computer vision, and Polars."
 listing:
-  contents:
-    - posts
-    - series/tutorials
-    - "!series/tutorials/index.qmd"
-    - series/notes
-    - "!series/notes/index.qmd"
-  sort: "date desc"
-  type: default
-  fields: [date, title, description, categories, reading-time]
-  categories: true
-  sort-ui: true
-  filter-ui: true
-  feed: true
-  page-size: 12
+  - id: articles
+    contents:
+      - "posts/*/index.qmd"
+    sort: "date desc"
+    type: default
+    fields: [date, title, description]
+    categories: false
+    sort-ui: false
+    filter-ui: true
+    feed: true
+  - id: polars-notes
+    contents:
+      - "posts/polars-study-notes/*.qmd"
+    sort: "date asc"
+    type: default
+    fields: [date, title]
+    categories: false
+    sort-ui: false
+    filter-ui: false
 page-layout: full
 title-block-banner: false
+toc: false
 ---
+
+```{=html}
+<div class="rl-heading" style="margin-top: 0.5rem;">
+  <span>Articles</span>
+</div>
+```
+
+::: {#articles}
+:::
+
+```{=html}
+<div class="rl-heading" id="polars-study-notes">
+  <span>Polars Study Notes</span>
+</div>
+```
+
+::: {#polars-notes}
+:::

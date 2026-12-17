@@ -9,18 +9,17 @@ project:
 
 website:
   title: "Talos"
-  description: "Engineering notes on computer vision, edge AI, ML compilation, and modern data tooling."
+  description: "Engineering notes on computer vision, edge AI, ML compilation, and data tooling."
   site-url: https://yuhche.github.io
   favicon: favicon.svg
   open-graph: true
   twitter-card: true
-  back-to-top-navigation: true
+  back-to-top-navigation: false
   search:
     location: navbar
     type: overlay
   navbar:
-    logo: favicon.svg
-    pinned: true
+    pinned: false
     left:
       - href: index.qmd
         text: Home
@@ -28,11 +27,6 @@ website:
         text: Writing
       - href: projects.qmd
         text: Projects
-      # Uncomment once tutorials or notes are added:
-      # - href: series/tutorials/index.qmd
-      #   text: Tutorials
-      # - href: series/notes/index.qmd
-      #   text: Notes
       - href: cv.qmd
         text: CV
       - href: about.qmd
@@ -41,24 +35,18 @@ website:
       - icon: github
         href: https://github.com/yuhche
         aria-label: GitHub
-      - icon: linkedin
-        href: https://www.linkedin.com/in/yuhua-cheng-nomad/
-        aria-label: LinkedIn
       - icon: rss
         href: blog.xml
         aria-label: RSS Feed
   page-footer:
-    left: "© 2026 Yuhua Cheng · Talos"
+    left: "Yuhua Cheng · Talos"
     right:
-      - icon: github
+      - text: "GitHub"
         href: https://github.com/yuhche
-        aria-label: GitHub
-      - icon: linkedin
+      - text: "LinkedIn"
         href: https://www.linkedin.com/in/yuhua-cheng-nomad/
-        aria-label: LinkedIn
-      - icon: rss
+      - text: "RSS"
         href: blog.xml
-        aria-label: RSS Feed
 
 format:
   html:
@@ -66,12 +54,12 @@ format:
       light: [cosmo, theme-light.scss]
       dark: [darkly, theme-dark.scss]
     css: styles.css
+    date-format: "YYYY-MM-DD"
     highlight-style: github
     code-copy: true
-    code-overflow: wrap
+    code-overflow: scroll
     smooth-scroll: true
     toc: true
     toc-depth: 3
-    toc-title: "On this page"
+    toc-title: "Contents"
     include-in-header: _includes/head.html
-    include-after-body: _includes/progress.html

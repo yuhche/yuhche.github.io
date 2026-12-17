@@ -1,84 +1,70 @@
 ---
-pagetitle: "Talos — Computer Vision, Edge AI & ML Engineering by Yuhua Cheng"
-description: "Engineering notes and projects on computer vision, edge AI, ML compilation, and modern data tooling by Yuhua Cheng."
+pagetitle: "Talos — Yuhua Cheng"
+description: "Engineering notes on computer vision, edge AI, ML compilation, and data tooling."
 page-layout: full
 toc: false
 listing:
-  - id: featured-projects
-    contents: projects
-    type: grid
-    grid-columns: 2
+  - id: articles
+    contents:
+      - "posts/*/index.qmd"
+    type: default
     sort: "date desc"
-    fields: [title, description, categories, date]
+    fields: [date, title]
     categories: false
     sort-ui: false
     filter-ui: false
-  - id: latest-posts
-    contents:
-      - posts
-      - series/tutorials
-      - "!series/tutorials/index.qmd"
-      - series/notes
-      - "!series/notes/index.qmd"
+  - id: projects-list
+    contents: projects
     type: default
     sort: "date desc"
-    max-items: 6
-    fields: [date, title, description, categories, reading-time]
+    fields: [date, title, description]
+    categories: false
+    sort-ui: false
+    filter-ui: false
+  - id: polars-notes
+    contents:
+      - "posts/polars-study-notes/*.qmd"
+    type: default
+    sort: "date asc"
+    fields: [date, title]
     categories: false
     sort-ui: false
     filter-ui: false
 ---
 
 ```{=html}
-<div class="t-hero">
-  <div class="t-kicker">
-    <span class="t-kicker-rule"></span>
-    <span>Yuhua Cheng · Computer Vision &amp; Edge AI · Sweden</span>
-  </div>
-  <h1 class="t-hero-title">Engineering vision systems <em>for the edge.</em></h1>
-  <p class="t-hero-lead">
-    I am a machine learning engineer working across image signal processing, object detection, segmentation, and efficient on-device inference. This is my technical notebook on computer vision, ML compilers, and data tooling.
+<div class="rl-bio">
+  <p>
+    <strong>Yuhua Cheng</strong> — Machine learning engineer in Sweden working on computer vision, image signal processing, ML compilation, and on-device edge inference.
+    <a href="about.html">About</a> · <a href="cv.html">CV</a> · <a href="https://github.com/yuhche">GitHub</a>
   </p>
-  <div class="t-hero-nav">
-    <a href="blog.html" class="t-btn t-btn-ink">Read the journal →</a>
-    <div class="t-inline-links">
-      <a href="projects.html">Projects</a>
-      <a href="cv.html">Curriculum Vitae</a>
-      <a href="https://github.com/yuhche">GitHub ↗</a>
-    </div>
-  </div>
 </div>
 
-<div class="t-section-head">
-  <div class="t-section-label">
-    <span class="t-section-num">01</span>
-    <span class="t-section-title">Selected Projects</span>
-  </div>
-  <a href="projects.html" class="t-section-link">All projects →</a>
+<div class="rl-heading">
+  <span>Writing</span>
+  <a href="blog.html">archive</a>
 </div>
 ```
 
-::: {#featured-projects}
+::: {#articles}
 :::
 
 ```{=html}
-<div class="t-section-head">
-  <div class="t-section-label">
-    <span class="t-section-num">02</span>
-    <span class="t-section-title">Recent Writing</span>
-  </div>
-  <a href="blog.html" class="t-section-link">Full archive →</a>
+<div class="rl-heading">
+  <span>Projects</span>
+  <a href="projects.html">all projects</a>
 </div>
 ```
 
-::: {#latest-posts}
+::: {#projects-list}
 :::
 
 ```{=html}
-<div class="t-colophon">
-  <p class="t-colophon-text">
-    <strong>Talos</strong> — named after the bronze automaton forged by Hephaestus to patrol Crete autonomously. A fitting emblem for machines that see, decide, and act on small hardware at the edge.
-  </p>
-  <a href="about.html" class="t-colophon-link">About &amp; story →</a>
+<div class="rl-heading">
+  <span>Polars Study Notes</span>
+  <a href="blog.html#polars-study-notes">9 notes</a>
 </div>
 ```
+
+::: {#polars-notes}
+:::

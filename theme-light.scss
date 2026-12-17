@@ -1,66 +1,54 @@
 /*-- scss:defaults --*/
 
-// Disable Bootswatch's unused Source Sans Pro download (we load fonts via _includes/head.html)
 $web-font-path: false;
 
-// Core palette — Warm Editorial Vellum, Deep Ink & Aegean Cobalt
-$body-bg: #f8f7f4;
-$body-color: #292524;
-$primary: #1d4ed8;
-$secondary: #57534e;
-$link-color: #1d4ed8;
-$link-hover-color: #1e3a8a;
+// Option C: Ultra-Minimal Research Log (Light — Lil'Log / Chip Huyen / Antirez)
+$body-bg: #fdfdfd;
+$body-color: #1f2328;
+$primary: #0969da;
+$secondary: #59636e;
+$link-color: #0969da;
+$link-hover-color: #0550ae;
 
-// Surfaces & borders (opaque hex for Dart Sass compatibility)
-$card-bg: #ffffff;
-$border-color: #e7e5e0;
-$navbar-bg: #f8f7f4;
-$navbar-fg: #1c1917;
-$navbar-hl: #1d4ed8;
-$footer-bg: #f8f7f4;
-$footer-fg: #78716c;
+$card-bg: #fdfdfd;
+$border-color: #e5e7eb;
+$navbar-bg: #fdfdfd;
+$navbar-fg: #1f2328;
+$navbar-hl: #0969da;
+$footer-bg: #fdfdfd;
+$footer-fg: #6e7781;
 
-// Typography
-$font-family-sans-serif: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-$headings-font-family: 'Newsreader', Georgia, 'Times New Roman', serif;
+$font-family-sans-serif: 'Source Sans 3', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+$headings-font-family: 'Source Sans 3', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 $font-family-monospace: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-$font-size-root: 16px;
-$line-height-base: 1.75;
-$headings-font-weight: 500;
-$headings-color: #141413;
+$font-size-root: 17px;
+$line-height-base: 1.72;
+$headings-font-weight: 700;
+$headings-color: #111111;
 
-// Code
-$code-bg: #efede8;
-$code-color: #1e3a8a;
-$code-block-bg: #f3f1ec;
+$code-bg: #f3f4f6;
+$code-color: #1f2328;
+$code-block-bg: #f6f6f6;
 $code-block-border-left: false;
 
-// TOC & callouts
-$toc-color: #78716c;
-$toc-active-border: #1d4ed8;
-$toc-inactive-border: #e7e5e0;
-$callout-border-width: 2.5px;
+$toc-color: #6e7781;
+$toc-active-border: #111111;
+$toc-inactive-border: #e5e7eb;
+$callout-border-width: 3px;
 
 /*-- scss:rules --*/
 
 :root {
-  --t-bg: #f8f7f4;
-  --t-surface: #ffffff;
-  --t-surface-subtle: #f1efe9;
-  --t-surface-hover: #f3f1ec;
-  --t-ink: #141413;
-  --t-ink-body: #292524;
-  --t-ink-muted: #57534e;
-  --t-ink-faint: #78716c;
-  --t-accent: #1d4ed8;
-  --t-accent-hover: #1e3a8a;
-  --t-accent-soft: rgba(29, 78, 216, 0.07);
-  --t-accent-border: rgba(29, 78, 216, 0.24);
-  --t-bronze: #9a6b32;
-  --t-border: #e7e5e0;
-  --t-border-strong: #d6d3cb;
-  --t-nav-bg: rgba(248, 247, 244, 0.86);
-  --t-code-bg: #f4f2ed;
-  --t-shadow-sm: 0 1px 2px rgba(20, 20, 19, 0.03);
-  --t-shadow-md: 0 12px 32px -12px rgba(20, 20, 19, 0.09), 0 2px 6px rgba(20, 20, 19, 0.03);
+  --rl-bg: #fdfdfd;
+  --rl-surface: #f6f6f6;
+  --rl-ink: #111111;
+  --rl-body: #24292f;
+  --rl-muted: #59636e;
+  --rl-faint: #6e7781;
+  --rl-border: #e5e7eb;
+  --rl-border-strong: #c9d1d9;
+  --rl-accent: #0969da;
+  --rl-accent-hover: #0550ae;
+  --rl-code-bg: #f6f6f6;
+  --rl-code-rail: #d0d7de;
 }

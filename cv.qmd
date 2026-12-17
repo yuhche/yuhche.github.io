@@ -1,92 +1,26 @@
 ---
 title: "Curriculum Vitae"
-subtitle: "Machine Learning Engineer — Computer Vision & Efficient Edge AI"
-toc: true
+toc: false
 ---
 
-```{=html}
-<div class="t-cv-bar">
-  <div class="t-cv-bar-info">
-    <strong>Yuhua Cheng</strong>
-    <span>Machine Learning Engineer · Based in Sweden</span>
-  </div>
-  <a href="files/cv.pdf" class="t-btn t-btn-ink">Download PDF →</a>
-</div>
-```
+Machine Learning Engineer — Computer Vision & Efficient Edge AI · Sweden.
+[Download PDF](files/cv.pdf) · [GitHub](https://github.com/yuhche) · [LinkedIn](https://www.linkedin.com/in/yuhua-cheng-nomad/)
 
 ## Experience
 
-```{=html}
-<div class="t-cv-list">
-  <div class="t-cv-row">
-    <div class="t-cv-period">Jun 2024 – Present</div>
-    <div>
-      <div class="t-cv-role">Machine Learning Engineer</div>
-      <div class="t-cv-org">Verisure Innovation AB · Sweden</div>
-      <ul>
-        <li>Building computer vision and efficient deep learning solutions for resource-constrained edge devices.</li>
-      </ul>
-    </div>
-  </div>
-</div>
-```
+**Machine Learning Engineer**, Verisure Innovation AB (Sweden) — *Jun 2024 – Present*
+
+- Building computer vision and efficient deep learning solutions for resource-constrained edge devices.
 
 ## Education
 
-```{=html}
-<div class="t-cv-list">
-  <div class="t-cv-row">
-    <div class="t-cv-period">Master's Degree</div>
-    <div>
-      <div class="t-cv-role">M.Sc. in High Performance Computing</div>
-      <div class="t-cv-org">Chalmers University of Technology · Gothenburg, Sweden</div>
-    </div>
-  </div>
-  <div class="t-cv-row">
-    <div class="t-cv-period">Bachelor's Degree</div>
-    <div>
-      <div class="t-cv-role">B.Eng. in Electrical Engineering</div>
-      <div class="t-cv-org">Beijing Normal University · Beijing, China</div>
-    </div>
-  </div>
-</div>
-```
+- **M.Sc. in High Performance Computing**, Chalmers University of Technology, Gothenburg, Sweden
+- **B.Eng. in Electrical Engineering**, Beijing Normal University, Beijing, China
 
 ## Technical Skills
 
-```{=html}
-<div class="t-cv-list">
-  <div class="t-skill-row">
-    <div class="t-skill-cat">Specialization</div>
-    <div class="t-skill-tags">
-      <span class="t-chip">Digital Image Processing</span>
-      <span class="t-chip">Computer Vision</span>
-      <span class="t-chip">Object Detection</span>
-      <span class="t-chip">Object Segmentation</span>
-      <span class="t-chip">Edge Computing</span>
-      <span class="t-chip">Efficient ML</span>
-    </div>
-  </div>
-  <div class="t-skill-row">
-    <div class="t-skill-cat">Frameworks</div>
-    <div class="t-skill-tags">
-      <span class="t-chip">PyTorch</span>
-      <span class="t-chip">TensorFlow</span>
-      <span class="t-chip">Keras</span>
-      <span class="t-chip">TFLite / LiteRT</span>
-      <span class="t-chip">TFLite Micro</span>
-      <span class="t-chip">Apache TVM</span>
-      <span class="t-chip">ncnn</span>
-      <span class="t-chip">Halide</span>
-      <span class="t-chip">OpenCV</span>
-    </div>
-  </div>
-  <div class="t-skill-row">
-    <div class="t-skill-cat">Languages</div>
-    <div class="t-skill-tags">
-      <span class="t-chip">Python</span>
-      <span class="t-chip">C++</span>
-    </div>
-  </div>
-</div>
-```
+| Area | Details |
+|---|---|
+| **Specialization** | Digital Image Processing, Computer Vision, Object Detection, Object Segmentation, Edge Computing, Efficient ML |
+| **Frameworks** | PyTorch, TensorFlow, Keras, TFLite / LiteRT, TFLite Micro, Apache TVM, ncnn, Halide, OpenCV |
+| **Languages** | Python, C++ |
