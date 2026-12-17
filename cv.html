@@ -30,6 +30,7 @@ ul.task-list li input[type="checkbox"] {
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
 <script src="site_libs/clipboard/clipboard.min.js"></script>
 <script src="site_libs/quarto-search/autocomplete.umd.js"></script>
 <script src="site_libs/quarto-search/fuse.min.js"></script>
@@ -48,9 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-7536f2eada32609f8f8aa236eb740d4e.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-6f60b77892fc3912b96dba6703ad4b02.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-2c5bf3a33c4a5e6a4f42e40c12bcd86e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-6f60b77892fc3912b96dba6703ad4b02.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-97111c654d1e0f67b1ad0f4bbed2a813.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-1206f797ffc101b6f1b615eeba3bb269.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-97111c654d1e0f67b1ad0f4bbed2a813.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -80,19 +81,19 @@ ul.task-list li input[type="checkbox"] {
 <style>html{ scroll-behavior: smooth; }</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
 
 
 <link rel="stylesheet" href="styles.css">
 <meta property="og:title" content="Curriculum Vitae – Talos">
-<meta property="og:description" content="Machine Learning Engineer — Computer Vision &amp; Efficient Edge AI">
+<meta property="og:description" content="Engineering notes on computer vision, edge AI, ML compilation, and data tooling.">
 <meta property="og:site_name" content="Talos">
 <meta name="twitter:title" content="Curriculum Vitae – Talos">
-<meta name="twitter:description" content="Machine Learning Engineer — Computer Vision &amp; Efficient Edge AI">
+<meta name="twitter:description" content="Engineering notes on computer vision, edge AI, ML compilation, and data tooling.">
 <meta name="twitter:card" content="summary">
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -269,10 +270,6 @@ ul.task-list li input[type="checkbox"] {
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
-    <a href="./index.html" class="navbar-brand navbar-brand-logo">
-    <img src="./favicon.svg" alt="" class="navbar-logo light-content">
-    <img src="./favicon.svg" alt="" class="navbar-logo dark-content">
-    </a>
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">Talos</span>
     </a>
@@ -310,11 +307,6 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text"></span></a>
   </li>  
   <li class="nav-item compact">
-    <a class="nav-link" href="https://www.linkedin.com/in/yuhua-cheng-nomad/"> <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
-</i> 
-<span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item compact">
     <a class="nav-link" href="./blog.xml"> <i class="bi bi-rss" role="img" aria-label="RSS Feed">
 </i> 
 <span class="menu-text"></span></a>
@@ -332,17 +324,7 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#experience" id="toc-experience" class="nav-link active" data-scroll-target="#experience">Experience</a></li>
-  <li><a href="#education" id="toc-education" class="nav-link" data-scroll-target="#education">Education</a></li>
-  <li><a href="#technical-skills" id="toc-technical-skills" class="nav-link" data-scroll-target="#technical-skills">Technical Skills</a></li>
-  </ul>
-</nav>
-    </div>
+    
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
@@ -350,7 +332,6 @@ ul.task-list li input[type="checkbox"] {
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Curriculum Vitae</h1>
-<p class="subtitle lead">Machine Learning Engineer — Computer Vision &amp; Efficient Edge AI</p>
 </div>
 
 
@@ -367,104 +348,54 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<div class="t-cv-bar">
-  <div class="t-cv-bar-info">
-    <strong>Yuhua Cheng</strong>
-    <span>Machine Learning Engineer · Based in Sweden</span>
-  </div>
-  <a href="files/cv.pdf" class="t-btn t-btn-ink">Download PDF →</a>
-</div>
+<p>Machine Learning Engineer — Computer Vision &amp; Efficient Edge AI · Sweden. <a href="files/cv.pdf">Download PDF</a> · <a href="https://github.com/yuhche">GitHub</a> · <a href="https://www.linkedin.com/in/yuhua-cheng-nomad/">LinkedIn</a></p>
 <section id="experience" class="level2">
 <h2 class="anchored" data-anchor-id="experience">Experience</h2>
-<div class="t-cv-list">
-  <div class="t-cv-row">
-    <div class="t-cv-period">Jun 2024 – Present</div>
-    <div>
-      <div class="t-cv-role">Machine Learning Engineer</div>
-      <div class="t-cv-org">Verisure Innovation AB · Sweden</div>
-      <ul>
-        <li>Building computer vision and efficient deep learning solutions for resource-constrained edge devices.</li>
-      </ul>
-    </div>
-  </div>
-</div>
+<p><strong>Machine Learning Engineer</strong>, Verisure Innovation AB (Sweden) — <em>Jun 2024 – Present</em></p>
+<ul>
+<li>Building computer vision and efficient deep learning solutions for resource-constrained edge devices.</li>
+</ul>
 </section>
 <section id="education" class="level2">
 <h2 class="anchored" data-anchor-id="education">Education</h2>
-<div class="t-cv-list">
-  <div class="t-cv-row">
-    <div class="t-cv-period">Master's Degree</div>
-    <div>
-      <div class="t-cv-role">M.Sc. in High Performance Computing</div>
-      <div class="t-cv-org">Chalmers University of Technology · Gothenburg, Sweden</div>
-    </div>
-  </div>
-  <div class="t-cv-row">
-    <div class="t-cv-period">Bachelor's Degree</div>
-    <div>
-      <div class="t-cv-role">B.Eng. in Electrical Engineering</div>
-      <div class="t-cv-org">Beijing Normal University · Beijing, China</div>
-    </div>
-  </div>
-</div>
+<ul>
+<li><strong>M.Sc. in High Performance Computing</strong>, Chalmers University of Technology, Gothenburg, Sweden</li>
+<li><strong>B.Eng. in Electrical Engineering</strong>, Beijing Normal University, Beijing, China</li>
+</ul>
 </section>
 <section id="technical-skills" class="level2">
 <h2 class="anchored" data-anchor-id="technical-skills">Technical Skills</h2>
-<div class="t-cv-list">
-  <div class="t-skill-row">
-    <div class="t-skill-cat">Specialization</div>
-    <div class="t-skill-tags">
-      <span class="t-chip">Digital Image Processing</span>
-      <span class="t-chip">Computer Vision</span>
-      <span class="t-chip">Object Detection</span>
-      <span class="t-chip">Object Segmentation</span>
-      <span class="t-chip">Edge Computing</span>
-      <span class="t-chip">Efficient ML</span>
-    </div>
-  </div>
-  <div class="t-skill-row">
-    <div class="t-skill-cat">Frameworks</div>
-    <div class="t-skill-tags">
-      <span class="t-chip">PyTorch</span>
-      <span class="t-chip">TensorFlow</span>
-      <span class="t-chip">Keras</span>
-      <span class="t-chip">TFLite / LiteRT</span>
-      <span class="t-chip">TFLite Micro</span>
-      <span class="t-chip">Apache TVM</span>
-      <span class="t-chip">ncnn</span>
-      <span class="t-chip">Halide</span>
-      <span class="t-chip">OpenCV</span>
-    </div>
-  </div>
-  <div class="t-skill-row">
-    <div class="t-skill-cat">Languages</div>
-    <div class="t-skill-tags">
-      <span class="t-chip">Python</span>
-      <span class="t-chip">C++</span>
-    </div>
-  </div>
-</div>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Area</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Specialization</strong></td>
+<td>Digital Image Processing, Computer Vision, Object Detection, Object Segmentation, Edge Computing, Efficient ML</td>
+</tr>
+<tr class="even">
+<td><strong>Frameworks</strong></td>
+<td>PyTorch, TensorFlow, Keras, TFLite / LiteRT, TFLite Micro, Apache TVM, ncnn, Halide, OpenCV</td>
+</tr>
+<tr class="odd">
+<td><strong>Languages</strong></td>
+<td>Python, C++</td>
+</tr>
+</tbody>
+</table>
 
 
 </section>
 
-<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
-<div id="nw-progress" aria-hidden="true"></div>
-<script>
-(function () {
-  var bar = document.getElementById("nw-progress");
-  if (!bar) return;
-  function update() {
-    var doc = document.documentElement;
-    var scrollTop = window.scrollY || doc.scrollTop;
-    var maxScroll = doc.scrollHeight - doc.clientHeight;
-    bar.style.width = maxScroll > 0 ? Math.min(100, (scrollTop / maxScroll) * 100) + "%" : "0%";
-  }
-  window.addEventListener("scroll", update, { passive: true });
-  window.addEventListener("resize", update, { passive: true });
-  update();
-})();
-</script>
+</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
@@ -993,30 +924,27 @@ ul.task-list li input[type="checkbox"] {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>© 2026 Yuhua Cheng · Talos</p>
+<p>Yuhua Cheng · Talos</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;
     </div>
     <div class="nav-footer-right">
       <ul class="footer-items list-unstyled">
-    <li class="nav-item compact">
+    <li class="nav-item">
     <a class="nav-link" href="https://github.com/yuhche">
-      <i class="bi bi-github" role="img" aria-label="GitHub">
-</i> 
-    </a>
+<p>GitHub</p>
+</a>
   </li>  
-    <li class="nav-item compact">
+    <li class="nav-item">
     <a class="nav-link" href="https://www.linkedin.com/in/yuhua-cheng-nomad/">
-      <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
-</i> 
-    </a>
+<p>LinkedIn</p>
+</a>
   </li>  
-    <li class="nav-item compact">
+    <li class="nav-item">
     <a class="nav-link" href="./blog.xml">
-      <i class="bi bi-rss" role="img" aria-label="RSS Feed">
-</i> 
-    </a>
+<p>RSS</p>
+</a>
   </li>  
 </ul>
     </div>

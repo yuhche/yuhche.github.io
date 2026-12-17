@@ -30,6 +30,7 @@ ul.task-list li input[type="checkbox"] {
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
 <script src="site_libs/clipboard/clipboard.min.js"></script>
 <script src="site_libs/quarto-search/autocomplete.umd.js"></script>
 <script src="site_libs/quarto-search/fuse.min.js"></script>
@@ -48,9 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-7536f2eada32609f8f8aa236eb740d4e.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-6f60b77892fc3912b96dba6703ad4b02.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-2c5bf3a33c4a5e6a4f42e40c12bcd86e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-6f60b77892fc3912b96dba6703ad4b02.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-97111c654d1e0f67b1ad0f4bbed2a813.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-1206f797ffc101b6f1b615eeba3bb269.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-97111c654d1e0f67b1ad0f4bbed2a813.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -80,15 +81,15 @@ ul.task-list li input[type="checkbox"] {
 <style>html{ scroll-behavior: smooth; }</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
 
 
 <link rel="stylesheet" href="styles.css">
 <meta property="og:title" content="About – Talos">
-<meta property="og:description" content="Machine learning engineer focused on computer vision and efficient on-device inference, based in Sweden.">
+<meta property="og:description" content="Engineering notes on computer vision, edge AI, ML compilation, and data tooling.">
 <meta property="og:site_name" content="Talos">
 <meta name="twitter:title" content="About – Talos">
-<meta name="twitter:description" content="Machine learning engineer focused on computer vision and efficient on-device inference, based in Sweden.">
+<meta name="twitter:description" content="Engineering notes on computer vision, edge AI, ML compilation, and data tooling.">
 <meta name="twitter:card" content="summary">
 </head>
 
@@ -269,10 +270,6 @@ ul.task-list li input[type="checkbox"] {
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
-    <a href="./index.html" class="navbar-brand navbar-brand-logo">
-    <img src="./favicon.svg" alt="" class="navbar-logo light-content">
-    <img src="./favicon.svg" alt="" class="navbar-logo dark-content">
-    </a>
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">Talos</span>
     </a>
@@ -310,11 +307,6 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text"></span></a>
   </li>  
   <li class="nav-item compact">
-    <a class="nav-link" href="https://www.linkedin.com/in/yuhua-cheng-nomad/"> <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
-</i> 
-<span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item compact">
     <a class="nav-link" href="./blog.xml"> <i class="bi bi-rss" role="img" aria-label="RSS Feed">
 </i> 
 <span class="menu-text"></span></a>
@@ -340,7 +332,6 @@ ul.task-list li input[type="checkbox"] {
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">About</h1>
-<p class="subtitle lead">Machine learning engineer focused on computer vision and efficient on-device inference, based in Sweden.</p>
 </div>
 
 
@@ -357,68 +348,29 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>I am <strong>Yuhua Cheng</strong>, a machine learning engineer based in Sweden. I work across the full vision stack — from image signal processing (ISP) and computational photography to object detection, tracking, segmentation, and face recognition systems running on resource-constrained edge hardware.</p>
-<p>This site is my technical notebook: a place to document benchmarks, architecture implementations from scratch, ML compiler experiments, and day-to-day engineering notes.</p>
-<div class="t-hero-nav" style="margin: 1.5rem 0 2.25rem;">
-  <a href="https://github.com/yuhche" class="t-btn t-btn-ink">GitHub ↗</a>
-  <a href="https://www.linkedin.com/in/yuhua-cheng-nomad/" class="t-btn t-btn-subtle">LinkedIn ↗</a>
-  <a href="cv.html" class="t-btn t-btn-subtle">Curriculum Vitae →</a>
-</div>
-
-<div class="t-myth-box">
-  <div class="t-myth-label">Why "Talos"?</div>
-  <p>
-    In Greek mythology, <strong>Talos</strong> was a giant bronze automaton forged by Hephaestus to guard Crete. He circled the island three times a day, watching for approaching ships and acting on what he saw — entirely on his own.
-  </p>
-  <p>
-    Often called the first robot, he captures what I aim to build: machines that see, decide, and act reliably on small hardware, right at the edge.
-  </p>
-</div>
+<p>I am <strong>Yuhua Cheng</strong>, a machine learning engineer based in Sweden. I work across the computer vision stack — image signal processing (ISP), computational photography, object detection, tracking, segmentation, and face/iris localization running on resource-constrained edge hardware.</p>
+<p>This site is named <strong>Talos</strong>, after the bronze automaton forged by Hephaestus in Greek mythology to patrol Crete autonomously — a fitting image for small machines that see, decide, and act at the edge.</p>
 <section id="focus-areas" class="level2">
 <h2 class="anchored" data-anchor-id="focus-areas">Focus Areas</h2>
-<div class="t-focus-grid">
-  <div class="t-focus-card">
-    <div class="t-focus-num">01</div>
-    <div class="t-focus-title">Edge ML Optimization &amp; Deployment</div>
-    <p>Bringing complex deep learning models to microcontrollers, mobile SoCs, and embedded devices through quantization, pruning, and runtime optimization.</p>
-  </div>
-  <div class="t-focus-card">
-    <div class="t-focus-num">02</div>
-    <div class="t-focus-title">Computer Vision Systems</div>
-    <p>Designing end-to-end vision pipelines covering ISP, object detection, tracking, semantic segmentation, and facial/iris landmark localization.</p>
-  </div>
-  <div class="t-focus-card">
-    <div class="t-focus-num">03</div>
-    <div class="t-focus-title">ML Compilation &amp; Acceleration</div>
-    <p>Exploring graph-level optimizations, custom codegen backends (Apache TVM BYOC, ncnn), and schedule-driven DSLs (Halide) for low-latency inference.</p>
-  </div>
-  <div class="t-focus-card">
-    <div class="t-focus-num">04</div>
-    <div class="t-focus-title">Vision Transformers &amp; Architectures</div>
-    <p>Implementing foundational and modern Transformer architectures — from self-attention and ViT to DETR and SegFormer — cleanly from scratch in PyTorch.</p>
-  </div>
-</div>
+<ul>
+<li><strong>Edge ML Optimization &amp; Deployment</strong> — quantization, pruning, and runtime optimization for microcontrollers, mobile SoCs, and embedded devices.</li>
+<li><strong>Computer Vision Systems</strong> — ISP, object detection, tracking, semantic segmentation, and iris/facial landmark localization.</li>
+<li><strong>ML Compilation &amp; Acceleration</strong> — graph-level optimizations, custom codegen backends (Apache TVM BYOC, ncnn), and Halide scheduling.</li>
+<li><strong>Vision Transformers</strong> — clean PyTorch implementations of self-attention, ViT, DETR, and SegFormer from scratch.</li>
+</ul>
+</section>
+<section id="links" class="level2">
+<h2 class="anchored" data-anchor-id="links">Links</h2>
+<ul>
+<li><a href="https://github.com/yuhche">GitHub</a></li>
+<li><a href="https://www.linkedin.com/in/yuhua-cheng-nomad/">LinkedIn</a></li>
+<li><a href="cv.html">Curriculum Vitae</a></li>
+</ul>
 
 
 </section>
 
-<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
-<div id="nw-progress" aria-hidden="true"></div>
-<script>
-(function () {
-  var bar = document.getElementById("nw-progress");
-  if (!bar) return;
-  function update() {
-    var doc = document.documentElement;
-    var scrollTop = window.scrollY || doc.scrollTop;
-    var maxScroll = doc.scrollHeight - doc.clientHeight;
-    bar.style.width = maxScroll > 0 ? Math.min(100, (scrollTop / maxScroll) * 100) + "%" : "0%";
-  }
-  window.addEventListener("scroll", update, { passive: true });
-  window.addEventListener("resize", update, { passive: true });
-  update();
-})();
-</script>
+</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
@@ -947,30 +899,27 @@ ul.task-list li input[type="checkbox"] {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>© 2026 Yuhua Cheng · Talos</p>
+<p>Yuhua Cheng · Talos</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;
     </div>
     <div class="nav-footer-right">
       <ul class="footer-items list-unstyled">
-    <li class="nav-item compact">
+    <li class="nav-item">
     <a class="nav-link" href="https://github.com/yuhche">
-      <i class="bi bi-github" role="img" aria-label="GitHub">
-</i> 
-    </a>
+<p>GitHub</p>
+</a>
   </li>  
-    <li class="nav-item compact">
+    <li class="nav-item">
     <a class="nav-link" href="https://www.linkedin.com/in/yuhua-cheng-nomad/">
-      <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
-</i> 
-    </a>
+<p>LinkedIn</p>
+</a>
   </li>  
-    <li class="nav-item compact">
+    <li class="nav-item">
     <a class="nav-link" href="./blog.xml">
-      <i class="bi bi-rss" role="img" aria-label="RSS Feed">
-</i> 
-    </a>
+<p>RSS</p>
+</a>
   </li>  
 </ul>
     </div>

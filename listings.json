@@ -7,6 +7,7 @@
     "listing": "/projects.html",
     "items": [
       "/projects/vit.html",
+      "/projects/polars-study-notes/index.html",
       "/projects/computational-photography.html",
       "/projects/ncnn-tvm.html",
       "/projects/iris-landmarks.html"
@@ -15,37 +16,36 @@
   {
     "listing": "/index.html",
     "items": [
+      "/posts/2026-12-16-idle-inference-server/index.html",
+      "/posts/2025-08-05-tfl-vs-tflm/index.html",
+      "/posts/welcome/index.html",
       "/projects/vit.html",
+      "/projects/polars-study-notes/index.html",
       "/projects/computational-photography.html",
       "/projects/ncnn-tvm.html",
-      "/projects/iris-landmarks.html",
-      "/posts/polars-study-notes/09-s3-integration.html",
-      "/posts/polars-study-notes/08-joins.html",
-      "/posts/polars-study-notes/07-datetime.html",
-      "/posts/polars-study-notes/06-data-integrity.html",
-      "/posts/polars-study-notes/05-structs.html",
-      "/posts/polars-study-notes/04-explode-lists.html",
-      "/posts/polars-study-notes/03-map-functions.html",
-      "/posts/polars-study-notes/02-window-functions.html",
-      "/posts/polars-study-notes/01-selectors.html",
-      "/posts/2025-08-05-tfl-vs-tflm/index.html",
-      "/posts/welcome/index.html"
+      "/projects/iris-landmarks.html"
     ]
   },
   {
     "listing": "/blog.html",
     "items": [
-      "/posts/polars-study-notes/09-s3-integration.html",
-      "/posts/polars-study-notes/08-joins.html",
-      "/posts/polars-study-notes/07-datetime.html",
-      "/posts/polars-study-notes/06-data-integrity.html",
-      "/posts/polars-study-notes/05-structs.html",
-      "/posts/polars-study-notes/04-explode-lists.html",
-      "/posts/polars-study-notes/03-map-functions.html",
-      "/posts/polars-study-notes/02-window-functions.html",
-      "/posts/polars-study-notes/01-selectors.html",
+      "/posts/2026-12-16-idle-inference-server/index.html",
       "/posts/2025-08-05-tfl-vs-tflm/index.html",
       "/posts/welcome/index.html"
+    ]
+  },
+  {
+    "listing": "/projects/polars-study-notes/index.html",
+    "items": [
+      "/projects/polars-study-notes/01-selectors.html",
+      "/projects/polars-study-notes/02-window-functions.html",
+      "/projects/polars-study-notes/03-map-functions.html",
+      "/projects/polars-study-notes/04-explode-lists.html",
+      "/projects/polars-study-notes/05-structs.html",
+      "/projects/polars-study-notes/06-data-integrity.html",
+      "/projects/polars-study-notes/07-datetime.html",
+      "/projects/polars-study-notes/08-joins.html",
+      "/projects/polars-study-notes/09-s3-integration.html"
     ]
   },
   {

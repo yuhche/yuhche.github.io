@@ -30,6 +30,7 @@ ul.task-list li input[type="checkbox"] {
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
 <script src="site_libs/clipboard/clipboard.min.js"></script>
 <script src="site_libs/quarto-search/autocomplete.umd.js"></script>
 <script src="site_libs/quarto-search/fuse.min.js"></script>
@@ -50,9 +51,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-7536f2eada32609f8f8aa236eb740d4e.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-6f60b77892fc3912b96dba6703ad4b02.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-2c5bf3a33c4a5e6a4f42e40c12bcd86e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-6f60b77892fc3912b96dba6703ad4b02.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-97111c654d1e0f67b1ad0f4bbed2a813.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-1206f797ffc101b6f1b615eeba3bb269.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-97111c654d1e0f67b1ad0f4bbed2a813.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -89,9 +90,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-date','listing-title','listing-description','listing-categories','listing-reading-time',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-date','listing-title','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       
-      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description","listing-categories"],
+      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -105,7 +106,7 @@ ul.task-list li input[type="checkbox"] {
 <style>html{ scroll-behavior: smooth; }</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -139,10 +140,8 @@ window.Quarto = {
 
 <link rel="stylesheet" href="styles.css">
 <link rel="alternate" type="application/rss+xml" title="Talos" href="blog.xml" data-external="1"><meta property="og:title" content="Writing – Talos">
-<meta property="og:description" content="Deep dives, benchmarks, and study notes on edge ML, computer vision, and Polars.">
 <meta property="og:site_name" content="Talos">
 <meta name="twitter:title" content="Writing – Talos">
-<meta name="twitter:description" content="Deep dives, benchmarks, and study notes on edge ML, computer vision, and Polars.">
 <meta name="twitter:card" content="summary">
 </head>
 
@@ -323,10 +322,6 @@ window.Quarto = {
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
-    <a href="./index.html" class="navbar-brand navbar-brand-logo">
-    <img src="./favicon.svg" alt="" class="navbar-logo light-content">
-    <img src="./favicon.svg" alt="" class="navbar-logo dark-content">
-    </a>
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">Talos</span>
     </a>
@@ -364,11 +359,6 @@ window.Quarto = {
 <span class="menu-text"></span></a>
   </li>  
   <li class="nav-item compact">
-    <a class="nav-link" href="https://www.linkedin.com/in/yuhua-cheng-nomad/"> <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
-</i> 
-<span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item compact">
     <a class="nav-link" href="./blog.xml"> <i class="bi bi-rss" role="img" aria-label="RSS Feed">
 </i> 
 <span class="menu-text"></span></a>
@@ -386,22 +376,19 @@ window.Quarto = {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(11)</span></div><div class="category" data-category="Y2xvdWQ=">cloud <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Y29kZQ==">code <span class="quarto-category-count">(1)</span></div><div class="category" data-category="ZGF0YS1lbmdpbmVlcmluZw==">data-engineering <span class="quarto-category-count">(8)</span></div><div class="category" data-category="ZGF0ZXRpbWU=">datetime <span class="quarto-category-count">(1)</span></div><div class="category" data-category="am9pbnM=">joins <span class="quarto-category-count">(1)</span></div><div class="category" data-category="bmV3cw==">news <span class="quarto-category-count">(1)</span></div><div class="category" data-category="cG9sYXJz">polars <span class="quarto-category-count">(9)</span></div><div class="category" data-category="cG9sYXJzLXN0dWR5LW5vdGVz">polars-study-notes <span class="quarto-category-count">(9)</span></div><div class="category" data-category="czM=">s3 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="dGZsaXRl">tflite <span class="quarto-category-count">(1)</span></div><div class="category" data-category="dGZsaXRlLW1pY3Jv">tflite-micro <span class="quarto-category-count">(1)</span></div><div class="category" data-category="dGlueW1s">tinyml <span class="quarto-category-count">(1)</span></div></div></div>
+    
 <!-- main -->
-<main class="content column-page-left" id="quarto-document-content" tabindex="-1">
+<main class="content column-page" id="quarto-document-content" tabindex="-1">
 
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Writing</h1>
-<p class="subtitle lead">Deep dives, benchmarks, and study notes on edge ML, computer vision, and Polars.</p>
 </div>
 
 
 
-<div class="quarto-title-meta column-page-left">
+<div class="quarto-title-meta column-page">
 
     
   
@@ -419,311 +406,36 @@ window.Quarto = {
 
 <div class="quarto-listing quarto-listing-container-default" id="listing-listing">
 <div class="listing-actions-group">
-   <div class="input-group input-group-sm quarto-listing-sort">
-    <span class="input-group-text"><i class="bi bi-sort-down"></i></span>
-    <select id="listing-listing-sort" class="form-select" aria-label="Order By" onchange="window['quarto-listings']['listing-listing'].sort(this.options[this.selectedIndex].value, { order: this.options[this.selectedIndex].getAttribute('data-direction')})">
-      <option value="" disabled="" selected="" hidden="">Order By</option>
-      <option value="index" data-direction="asc">Default</option>
-      <option value="listing-title" data-direction="asc">
-        Title
-      </option>
-      <option value="listing-date-sort" data-direction="asc">
-        Date - Oldest
-      </option>
-      <option value="listing-date-sort" data-direction="desc">
-        Date - Newest
-      </option>
-    </select>
-  </div>
     <div class="input-group input-group-sm quarto-listing-filter">
       <span class="input-group-text"><i class="bi bi-search"></i></span>
       <input type="text" class="search form-control" placeholder="Filter">
     </div>
 </div>
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="cG9sYXJzJTJDZGF0YS1lbmdpbmVlcmluZyUyQ3MzJTJDY2xvdWQlMkNwb2xhcnMtc3R1ZHktbm90ZXM=" data-listing-date-sort="1770681600000" data-listing-file-modified-sort="1796246034833" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="8" data-listing-word-count-sort="1445">
+<div class="quarto-post image-right" data-index="0" data-categories="cHl0aG9uJTJDYXN5bmNpbyUyQ2Zhc3RhcGklMkNwZXJmb3JtYW5jZSUyQ29wZW5jdiUyQ2NvZGU=" data-listing-date-sort="1797379200000" data-listing-file-modified-sort="1797520344268" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="10" data-listing-word-count-sort="1825">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/polars-study-notes/09-s3-integration.html" class="no-external-icon">Polars Study Note 09: Working with S3</a>
+<a href="./posts/2026-12-16-idle-inference-server/index.html" class="no-external-icon">My Inference Server Was 66% Idle, and No Single Line of Code Was Slow</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cG9sYXJz'); return false;">polars</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('ZGF0YS1lbmdpbmVlcmluZw=='); return false;">data-engineering</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('czM='); return false;">s3</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Y2xvdWQ='); return false;">cloud</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('cG9sYXJzLXN0dWR5LW5vdGVz'); return false;">polars-study-notes</div>
-
-</div>
 <div class="listing-description">
-<a href="./posts/polars-study-notes/09-s3-integration.html" class="no-external-icon">
-<p>How to read, scan, and analyze Parquet data on S3 directly from Polars — with lazy evaluation, anonymous access, and streaming</p>
+<a href="./posts/2026-12-16-idle-inference-server/index.html" class="no-external-icon">
+<p>Two small changes, one on each side of an HTTP call, made a CPU-bound evaluation pipeline 1.6× faster without changing a single prediction. Plus a three-line NMS prefilter that is 29× faster with identical output.</p>
 </a>
 </div>
 </div>
 <div class="metadata">
-<a href="./posts/polars-study-notes/09-s3-integration.html" class="no-external-icon">
+<a href="./posts/2026-12-16-idle-inference-server/index.html" class="no-external-icon">
 <div class="listing-date">
-Feb 10, 2026
+2026-12-16
 </div>
-<div class="listing-reading-time">8 min</div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="1" data-categories="cG9sYXJzJTJDZGF0YS1lbmdpbmVlcmluZyUyQ2pvaW5zJTJDcG9sYXJzLXN0dWR5LW5vdGVz" data-listing-date-sort="1770508800000" data-listing-file-modified-sort="1796246034833" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="13" data-listing-word-count-sort="2565">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/polars-study-notes/08-joins.html" class="no-external-icon">Polars Study Note 08: Joins</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cG9sYXJz'); return false;">polars</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('ZGF0YS1lbmdpbmVlcmluZw=='); return false;">data-engineering</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('am9pbnM='); return false;">joins</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('cG9sYXJzLXN0dWR5LW5vdGVz'); return false;">polars-study-notes</div>
-
-</div>
-<div class="listing-description">
-<a href="./posts/polars-study-notes/08-joins.html" class="no-external-icon">
-<p>Comprehensive guide to all join types in Polars with practical examples</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./posts/polars-study-notes/08-joins.html" class="no-external-icon">
-<div class="listing-date">
-Feb 8, 2026
-</div>
-<div class="listing-reading-time">13 min</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="2" data-categories="cG9sYXJzJTJDZGF0ZXRpbWUlMkNwb2xhcnMtc3R1ZHktbm90ZXM=" data-listing-date-sort="1770076800000" data-listing-file-modified-sort="1796246034832" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="827">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/polars-study-notes/07-datetime.html" class="no-external-icon">Polars Study Note 07: Date/Time — Parsing, Durations, and Time Zones</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cG9sYXJz'); return false;">polars</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('ZGF0ZXRpbWU='); return false;">datetime</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('cG9sYXJzLXN0dWR5LW5vdGVz'); return false;">polars-study-notes</div>
-
-</div>
-<div class="listing-description">
-<a href="./posts/polars-study-notes/07-datetime.html" class="no-external-icon">
-<p>Practical guide to parsing dates/times, working with durations, and handling time zones in Polars</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./posts/polars-study-notes/07-datetime.html" class="no-external-icon">
-<div class="listing-date">
-Feb 3, 2026
-</div>
-<div class="listing-reading-time">5 min</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="3" data-categories="cG9sYXJzJTJDZGF0YS1lbmdpbmVlcmluZyUyQ3BvbGFycy1zdHVkeS1ub3Rlcw==" data-listing-date-sort="1769990400000" data-listing-file-modified-sort="1796246034832" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="14" data-listing-word-count-sort="2700">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/polars-study-notes/06-data-integrity.html" class="no-external-icon">Polars Study Note 06: Data Integrity - Handling Nulls and Schema Validation</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cG9sYXJz'); return false;">polars</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('ZGF0YS1lbmdpbmVlcmluZw=='); return false;">data-engineering</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('cG9sYXJzLXN0dWR5LW5vdGVz'); return false;">polars-study-notes</div>
-
-</div>
-<div class="listing-description">
-<a href="./posts/polars-study-notes/06-data-integrity.html" class="no-external-icon">
-<p>Learn to maintain data integrity in Polars through null handling techniques and schema validation strategies</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./posts/polars-study-notes/06-data-integrity.html" class="no-external-icon">
-<div class="listing-date">
-Feb 2, 2026
-</div>
-<div class="listing-reading-time">14 min</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="4" data-categories="cG9sYXJzJTJDZGF0YS1lbmdpbmVlcmluZyUyQ3BvbGFycy1zdHVkeS1ub3Rlcw==" data-listing-date-sort="1769644800000" data-listing-file-modified-sort="1796246034832" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="12" data-listing-word-count-sort="2212">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/polars-study-notes/05-structs.html" class="no-external-icon">Polars Study Note 05: Working with Structs - Nested Data Structures</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cG9sYXJz'); return false;">polars</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('ZGF0YS1lbmdpbmVlcmluZw=='); return false;">data-engineering</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('cG9sYXJzLXN0dWR5LW5vdGVz'); return false;">polars-study-notes</div>
-
-</div>
-<div class="listing-description">
-<a href="./posts/polars-study-notes/05-structs.html" class="no-external-icon">
-<p>Understanding how to work with struct columns in Polars for hierarchical and nested data</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./posts/polars-study-notes/05-structs.html" class="no-external-icon">
-<div class="listing-date">
-Jan 29, 2026
-</div>
-<div class="listing-reading-time">12 min</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="5" data-categories="cG9sYXJzJTJDZGF0YS1lbmdpbmVlcmluZyUyQ3BvbGFycy1zdHVkeS1ub3Rlcw==" data-listing-date-sort="1769558400000" data-listing-file-modified-sort="1796246034832" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="12" data-listing-word-count-sort="2228">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/polars-study-notes/04-explode-lists.html" class="no-external-icon">Polars Study Note 04: Working with Lists - explode, implode, and List Operations</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cG9sYXJz'); return false;">polars</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('ZGF0YS1lbmdpbmVlcmluZw=='); return false;">data-engineering</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('cG9sYXJzLXN0dWR5LW5vdGVz'); return false;">polars-study-notes</div>
-
-</div>
-<div class="listing-description">
-<a href="./posts/polars-study-notes/04-explode-lists.html" class="no-external-icon">
-<p>Understanding how to work with nested list data in Polars using explode, implode, and list operations</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./posts/polars-study-notes/04-explode-lists.html" class="no-external-icon">
-<div class="listing-date">
-Jan 28, 2026
-</div>
-<div class="listing-reading-time">12 min</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="6" data-categories="cG9sYXJzJTJDZGF0YS1lbmdpbmVlcmluZyUyQ3BvbGFycy1zdHVkeS1ub3Rlcw==" data-listing-date-sort="1768780800000" data-listing-file-modified-sort="1796246034832" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="529">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/polars-study-notes/03-map-functions.html" class="no-external-icon">Polars Study Note 03: map_elements vs map_batches vs Native Expressions</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cG9sYXJz'); return false;">polars</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('ZGF0YS1lbmdpbmVlcmluZw=='); return false;">data-engineering</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('cG9sYXJzLXN0dWR5LW5vdGVz'); return false;">polars-study-notes</div>
-
-</div>
-<div class="listing-description">
-<a href="./posts/polars-study-notes/03-map-functions.html" class="no-external-icon">
-<p>Understanding when to use map_elements, map_batches, and native Polars expressions</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./posts/polars-study-notes/03-map-functions.html" class="no-external-icon">
-<div class="listing-date">
-Jan 19, 2026
-</div>
-<div class="listing-reading-time">3 min</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="7" data-categories="cG9sYXJzJTJDZGF0YS1lbmdpbmVlcmluZyUyQ3BvbGFycy1zdHVkeS1ub3Rlcw==" data-listing-date-sort="1768694400000" data-listing-file-modified-sort="1796246034832" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="400">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/polars-study-notes/02-window-functions.html" class="no-external-icon">Polars Study Note 02: Window Functions</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cG9sYXJz'); return false;">polars</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('ZGF0YS1lbmdpbmVlcmluZw=='); return false;">data-engineering</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('cG9sYXJzLXN0dWR5LW5vdGVz'); return false;">polars-study-notes</div>
-
-</div>
-<div class="listing-description">
-<a href="./posts/polars-study-notes/02-window-functions.html" class="no-external-icon">
-<p>Master window functions in Polars for advanced data transformations</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./posts/polars-study-notes/02-window-functions.html" class="no-external-icon">
-<div class="listing-date">
-Jan 18, 2026
-</div>
-<div class="listing-reading-time">2 min</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="8" data-categories="cG9sYXJzJTJDZGF0YS1lbmdpbmVlcmluZyUyQ3BvbGFycy1zdHVkeS1ub3Rlcw==" data-listing-date-sort="1768608000000" data-listing-file-modified-sort="1796246034832" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="781">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/polars-study-notes/01-selectors.html" class="no-external-icon">Polars Study Note 01: Selectors</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cG9sYXJz'); return false;">polars</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('ZGF0YS1lbmdpbmVlcmluZw=='); return false;">data-engineering</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('cG9sYXJzLXN0dWR5LW5vdGVz'); return false;">polars-study-notes</div>
-
-</div>
-<div class="listing-description">
-<a href="./posts/polars-study-notes/01-selectors.html" class="no-external-icon">
-<p>Polars selectors for efficient column selection</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./posts/polars-study-notes/01-selectors.html" class="no-external-icon">
-<div class="listing-date">
-Jan 17, 2026
-</div>
-<div class="listing-reading-time">4 min</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="9" data-categories="dGZsaXRlJTJDdGZsaXRlLW1pY3JvJTJDY29kZSUyQ3RpbnltbA==" data-listing-date-sort="1754352000000" data-listing-file-modified-sort="1796246034818" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1061">
+<div class="quarto-post image-right" data-index="1" data-categories="dGZsaXRlJTJDdGZsaXRlLW1pY3JvJTJDY29kZSUyQ3RpbnltbA==" data-listing-date-sort="1754352000000" data-listing-file-modified-sort="1797520344254" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1061">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="./posts/2025-08-05-tfl-vs-tflm/index.html" class="no-external-icon">Difference between TFLite Python API vs TFLite Micro Python API</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('dGZsaXRl'); return false;">tflite</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('dGZsaXRlLW1pY3Jv'); return false;">tflite-micro</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Y29kZQ=='); return false;">code</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('dGlueW1s'); return false;">tinyml</div>
-
-</div>
 <div class="listing-description">
 <a href="./posts/2025-08-05-tfl-vs-tflm/index.html" class="no-external-icon">
 <p>Comparing the TFLite (LiteRT) and TFLite Micro Python APIs on YOLOv8n — API differences, inference speed, and why their quantized outputs diverge.</p>
@@ -733,22 +445,16 @@ Jan 17, 2026
 <div class="metadata">
 <a href="./posts/2025-08-05-tfl-vs-tflm/index.html" class="no-external-icon">
 <div class="listing-date">
-Aug 5, 2025
+2025-08-05
 </div>
-<div class="listing-reading-time">6 min</div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="10" data-categories="bmV3cw==" data-listing-date-sort="1754092800000" data-listing-file-modified-sort="1796246034833" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="41">
+<div class="quarto-post image-right" data-index="2" data-categories="bmV3cw==" data-listing-date-sort="1754092800000" data-listing-file-modified-sort="1797520344268" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="41">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="./posts/welcome/index.html" class="no-external-icon">Welcome To My Blog</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('bmV3cw=='); return false;">news</div>
-
-</div>
 <div class="listing-description">
 <a href="./posts/welcome/index.html" class="no-external-icon">
 <p>An introduction to Talos — documenting my learning journey across computer vision, edge ML, ML compilation, and modern data tooling.</p>
@@ -758,31 +464,14 @@ Aug 5, 2025
 <div class="metadata">
 <a href="./posts/welcome/index.html" class="no-external-icon">
 <div class="listing-date">
-Aug 2, 2025
+2025-08-02
 </div>
-<div class="listing-reading-time">1 min</div>
 </a>
 </div>
 </div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
-</div><a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
-<div id="nw-progress" aria-hidden="true"></div>
-<script>
-(function () {
-  var bar = document.getElementById("nw-progress");
-  if (!bar) return;
-  function update() {
-    var doc = document.documentElement;
-    var scrollTop = window.scrollY || doc.scrollTop;
-    var maxScroll = doc.scrollHeight - doc.clientHeight;
-    bar.style.width = maxScroll > 0 ? Math.min(100, (scrollTop / maxScroll) * 100) + "%" : "0%";
-  }
-  window.addEventListener("scroll", update, { passive: true });
-  window.addEventListener("resize", update, { passive: true });
-  update();
-})();
-</script>
+</div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
@@ -1311,30 +1000,27 @@ Aug 2, 2025
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>© 2026 Yuhua Cheng · Talos</p>
+<p>Yuhua Cheng · Talos</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;
     </div>
     <div class="nav-footer-right">
       <ul class="footer-items list-unstyled">
-    <li class="nav-item compact">
+    <li class="nav-item">
     <a class="nav-link" href="https://github.com/yuhche">
-      <i class="bi bi-github" role="img" aria-label="GitHub">
-</i> 
-    </a>
+<p>GitHub</p>
+</a>
   </li>  
-    <li class="nav-item compact">
+    <li class="nav-item">
     <a class="nav-link" href="https://www.linkedin.com/in/yuhua-cheng-nomad/">
-      <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
-</i> 
-    </a>
+<p>LinkedIn</p>
+</a>
   </li>  
-    <li class="nav-item compact">
+    <li class="nav-item">
     <a class="nav-link" href="./blog.xml">
-      <i class="bi bi-rss" role="img" aria-label="RSS Feed">
-</i> 
-    </a>
+<p>RSS</p>
+</a>
   </li>  
 </ul>
     </div>
