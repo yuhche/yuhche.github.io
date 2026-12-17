@@ -5,6 +5,7 @@ date: "2026-01-19"
 categories: [polars, data-engineering, polars-study-notes]
 description: "Understanding when to use map_elements, map_batches, and native Polars expressions"
 aliases:
+  - /posts/polars-study-notes/03-map-functions.html
   - /posts/100-days-of-polars/2026-01-19-day003-map-functions.html
 ---
 

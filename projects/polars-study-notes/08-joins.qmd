@@ -6,6 +6,7 @@ categories: [polars, data-engineering, joins, polars-study-notes]
 description: "Comprehensive guide to all join types in Polars with practical examples"
 toc: true
 aliases:
+  - /posts/polars-study-notes/08-joins.html
   - /posts/100-days-of-polars/2026-02-08-day008-joins.html
 ---
 

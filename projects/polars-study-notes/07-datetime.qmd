@@ -6,6 +6,7 @@ categories: [polars, datetime, polars-study-notes]
 description: "Practical guide to parsing dates/times, working with durations, and handling time zones in Polars"
 toc: true
 aliases:
+  - /posts/polars-study-notes/07-datetime.html
   - /posts/100-days-of-polars/2026-02-03-day007-datetime.html
 ---
 

@@ -1,7 +1,9 @@
 ---
 title: "Projects"
 listing:
-  contents: projects
+  contents:
+    - "projects/*.qmd"
+    - "projects/*/index.qmd"
   type: default
   sort: "date desc"
   fields: [date, title, description]

@@ -5,6 +5,7 @@ date: "2026-01-18"
 categories: [polars, data-engineering, polars-study-notes]
 description: "Master window functions in Polars for advanced data transformations"
 aliases:
+  - /posts/polars-study-notes/02-window-functions.html
   - /posts/100-days-of-polars/2026-01-18-day002-window-function.html
 ---
 

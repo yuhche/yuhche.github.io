@@ -5,6 +5,7 @@ date: "2026-01-29"
 categories: [polars, data-engineering, polars-study-notes]
 description: "Understanding how to work with struct columns in Polars for hierarchical and nested data"
 aliases:
+  - /posts/polars-study-notes/05-structs.html
   - /posts/100-days-of-polars/2026-01-29-day005-structs.html
 ---
 

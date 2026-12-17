@@ -14,19 +14,12 @@ listing:
     sort-ui: false
     filter-ui: false
   - id: projects-list
-    contents: projects
+    contents:
+      - "projects/*.qmd"
+      - "projects/*/index.qmd"
     type: default
     sort: "date desc"
     fields: [date, title, description]
-    categories: false
-    sort-ui: false
-    filter-ui: false
-  - id: polars-notes
-    contents:
-      - "posts/polars-study-notes/*.qmd"
-    type: default
-    sort: "date asc"
-    fields: [date, title]
     categories: false
     sort-ui: false
     filter-ui: false
@@ -57,14 +50,4 @@ listing:
 ```
 
 ::: {#projects-list}
-:::
-
-```{=html}
-<div class="rl-heading">
-  <span>Polars Study Notes</span>
-  <a href="blog.html#polars-study-notes">9 notes</a>
-</div>
-```
-
-::: {#polars-notes}
 :::

@@ -5,6 +5,7 @@ date: "2026-01-17"
 categories: [polars, data-engineering, polars-study-notes]
 description: "Polars selectors for efficient column selection"
 aliases:
+  - /posts/polars-study-notes/01-selectors.html
   - /posts/100-days-of-polars/2026-01-17-day001-selectors.html
 ---
 

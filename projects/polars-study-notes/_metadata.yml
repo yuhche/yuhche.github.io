@@ -1,0 +1,5 @@
+freeze: true
+title-block-banner: false
+page-layout: article
+toc: true
+toc-location: right

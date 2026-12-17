@@ -1,0 +1,21 @@
+---
+title: "Polars Study Notes"
+description: "A 9-part hands-on study series on Polars — selectors, window functions, expressions, lists, structs, data integrity, datetime, joins, and S3 streaming."
+date: "2026-02-10"
+categories: [Polars, Data Engineering, Python]
+listing:
+  contents:
+    - "*.qmd"
+    - "!index.qmd"
+  sort: "date asc"
+  type: default
+  fields: [date, title, description]
+  categories: false
+  sort-ui: false
+  filter-ui: false
+toc: false
+---
+
+A structured series of practical study notes exploring Polars expressions, nested types, lazy evaluation, joins, and cloud storage integration.
+
+## Notes
